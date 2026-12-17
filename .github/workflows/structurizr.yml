@@ -13,7 +13,16 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Prepare the writable workspace for Structurizr
+        run: |
+          mkdir -p "$RUNNER_TEMP/grantsync"
+          cp workspace.dsl "$RUNNER_TEMP/grantsync/"
+          echo "WORKSPACE_DIR=$RUNNER_TEMP/grantsync" >> "$GITHUB_ENV"
+          echo "LOCAL_UID=$(id -u)" >> "$GITHUB_ENV"
+          echo "LOCAL_GID=$(id -g)" >> "$GITHUB_ENV"
       - name: Check Docker and the workspace
         run: |
           set -eu
@@ -29,7 +38,7 @@ jobs:
           docker compose up -d
           docker compose ps
           curl -fsSL --retry 30 --retry-delay 2 --retry-all-errors --max-time 8 http://127.0.0.1:8080/ -o /tmp/dashboard.html
-          grep -i 'GrantSync' /tmp/dashboard.html | head -c 280
+          grep -i -m 2 -E '<title>|GrantSync' /tmp/dashboard.html | cut -c1-180
           grep -qi 'GrantSync' /tmp/dashboard.html
           echo 'Structurizr local returned the GrantSync workspace'
       - name: Stop the container

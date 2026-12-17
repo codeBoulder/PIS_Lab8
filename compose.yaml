@@ -3,10 +3,11 @@ services:
   structurizr:
     image: structurizr/structurizr@sha256:8aebde645a7cc8d3b9e1e774cd6d75a84ce45d74ae70eb783876182fe7db31a2
     command: ["local"]
+    user: "${LOCAL_UID:-1000}:${LOCAL_GID:-1000}"
     ports:
       - "127.0.0.1:${GRANTSYNC_PORT:-8080}:8080"
     volumes:
       - type: bind
-        source: .
+        source: "${WORKSPACE_DIR:-.}"
         target: /usr/local/structurizr
     restart: "no"

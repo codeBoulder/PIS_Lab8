@@ -14,6 +14,8 @@ docker compose run --rm --no-deps structurizr validate -workspace /usr/local/str
 docker compose up -d
 ```
 
+У Linux, якщо каталог належить користувачу з UID або GID, відмінними від 1000, перед командами Compose виконайте `export LOCAL_UID=$(id -u) LOCAL_GID=$(id -g)`. У GitHub Actions ці параметри визначаються автоматично, а контейнеру надається окрема робоча копія моделі.
+
 Відкрийте [Structurizr local](http://localhost:8080) і перейдіть до Diagrams. Після завершення виконайте `docker compose down`. Щоб змінити порт, задайте змінну середовища GRANTSYNC_PORT перед запуском.
 
 Модель зберігається у [workspace.dsl](workspace.dsl), експорт — у [workspace.json](workspace.json). У compose.yaml зафіксовано образ structurizr/structurizr за SHA-256. GitHub Actions перевіряє файл моделі й запускає Structurizr local у тимчасовому контейнері.
