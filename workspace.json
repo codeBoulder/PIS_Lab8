@@ -1,1402 +1,1753 @@
 {
-  "configuration" : {
-    "scope" : "SoftwareSystem"
+  "configuration": {
+    "scope": "SoftwareSystem"
   },
-  "description" : "Підготовка та перевірка готовності грантових заявок",
-  "documentation" : { },
-  "id" : 1,
-  "lastModifiedDate" : "2026-12-17T22:52:53Z",
-  "model" : {
-    "deploymentNodes" : [ {
-      "children" : [ {
-        "containerInstances" : [ {
-          "containerId" : "13",
-          "environment" : "Production",
-          "id" : "74",
-          "instanceId" : 1,
-          "properties" : {
-            "structurizr.dsl.identifier" : "c2fdac39-1455-44b9-ace8-82cf6f135e75"
-          },
-          "relationships" : [ {
-            "description" : "Передає запити",
-            "destinationId" : "77",
-            "id" : "79",
-            "linkedRelationshipId" : "46",
-            "sourceId" : "74",
-            "technology" : "JSON / HTTPS"
-          } ],
-          "tags" : "Container Instance"
-        } ],
-        "description" : "Виконує інтерфейс",
-        "environment" : "Production",
-        "id" : "73",
-        "instances" : "1",
-        "name" : "Браузер",
-        "properties" : {
-          "structurizr.dsl.identifier" : "eb9d9425-1675-4481-ad6e-6487ac203b96"
-        },
-        "tags" : "Element,Deployment Node",
-        "technology" : "Chrome, Firefox"
-      } ],
-      "description" : "Робоче місце",
-      "environment" : "Production",
-      "id" : "72",
-      "instances" : "1",
-      "name" : "Пристрій учасника",
-      "properties" : {
-        "structurizr.dsl.identifier" : "bdb6f4f0-2b0e-4fe8-b23c-0ad4e97efaaa"
-      },
-      "tags" : "Element,Deployment Node",
-      "technology" : "ПК або смартфон"
-    }, {
-      "children" : [ {
-        "containerInstances" : [ {
-          "containerId" : "16",
-          "environment" : "Production",
-          "id" : "77",
-          "instanceId" : 1,
-          "properties" : {
-            "structurizr.dsl.identifier" : "dd30c042-2661-445f-b1fc-78f20d4daa1d"
-          },
-          "relationships" : [ {
-            "description" : "Повертає стан",
-            "destinationId" : "74",
-            "id" : "78",
-            "linkedRelationshipId" : "47",
-            "sourceId" : "77",
-            "technology" : "JSON / HTTPS"
-          }, {
-            "description" : "Читає й записує",
-            "destinationId" : "82",
-            "id" : "83",
-            "linkedRelationshipId" : "48",
-            "sourceId" : "77",
-            "technology" : "SQL / TLS"
-          }, {
-            "description" : "Архівує квитанцію",
-            "destinationId" : "85",
-            "id" : "86",
-            "linkedRelationshipId" : "49",
-            "sourceId" : "77",
-            "technology" : "S3 / HTTPS"
-          } ],
-          "tags" : "Container Instance"
-        } ],
-        "description" : "Обробляє запити",
-        "environment" : "Production",
-        "id" : "76",
-        "instances" : "1",
-        "name" : "Сервер застосунку",
-        "properties" : {
-          "structurizr.dsl.identifier" : "ed77b34f-ce8d-4c13-8296-44909462fbe7"
-        },
-        "tags" : "Element,Deployment Node",
-        "technology" : "Linux, JVM"
-      }, {
-        "children" : [ {
-          "containerInstances" : [ {
-            "containerId" : "14",
-            "environment" : "Production",
-            "id" : "82",
-            "instanceId" : 1,
-            "properties" : {
-              "structurizr.dsl.identifier" : "2acc363d-aef5-4ad7-854c-f2b7d6bad45a"
+  "description": "Підготовка та перевірка готовності грантових заявок",
+  "documentation": {},
+  "id": 1,
+  "lastModifiedDate": "2026-12-17T22:52:53Z",
+  "model": {
+    "deploymentNodes": [
+      {
+        "children": [
+          {
+            "containerInstances": [
+              {
+                "containerId": "13",
+                "environment": "Production",
+                "id": "74",
+                "instanceId": 1,
+                "properties": {
+                  "structurizr.dsl.identifier": "c2fdac39-1455-44b9-ace8-82cf6f135e75"
+                },
+                "relationships": [
+                  {
+                    "description": "Передає запити",
+                    "destinationId": "77",
+                    "id": "79",
+                    "linkedRelationshipId": "46",
+                    "sourceId": "74",
+                    "technology": "JSON / HTTPS"
+                  }
+                ],
+                "tags": "Container Instance"
+              }
+            ],
+            "description": "Виконує інтерфейс",
+            "environment": "Production",
+            "id": "73",
+            "instances": "1",
+            "name": "Браузер",
+            "properties": {
+              "structurizr.dsl.identifier": "eb9d9425-1675-4481-ad6e-6487ac203b96"
             },
-            "tags" : "Container Instance"
-          } ],
-          "description" : "Виконує транзакції",
-          "environment" : "Production",
-          "id" : "81",
-          "instances" : "1",
-          "name" : "Сервер БД",
-          "properties" : {
-            "structurizr.dsl.identifier" : "5c3ba356-03f8-487a-a9bd-d32ae0a33f72"
-          },
-          "tags" : "Element,Deployment Node",
-          "technology" : "Linux, MariaDB"
-        }, {
-          "containerInstances" : [ {
-            "containerId" : "15",
-            "environment" : "Production",
-            "id" : "85",
-            "instanceId" : 1,
-            "properties" : {
-              "structurizr.dsl.identifier" : "2175f067-8a93-43ca-a019-b7e6e7b6240e"
+            "tags": "Element,Deployment Node",
+            "technology": "Chrome, Firefox"
+          }
+        ],
+        "description": "Робоче місце",
+        "environment": "Production",
+        "id": "72",
+        "instances": "1",
+        "name": "Пристрій учасника",
+        "properties": {
+          "structurizr.dsl.identifier": "bdb6f4f0-2b0e-4fe8-b23c-0ad4e97efaaa"
+        },
+        "tags": "Element,Deployment Node",
+        "technology": "ПК або смартфон"
+      },
+      {
+        "children": [
+          {
+            "containerInstances": [
+              {
+                "containerId": "16",
+                "environment": "Production",
+                "id": "77",
+                "instanceId": 1,
+                "properties": {
+                  "structurizr.dsl.identifier": "dd30c042-2661-445f-b1fc-78f20d4daa1d"
+                },
+                "relationships": [
+                  {
+                    "description": "Повертає стан",
+                    "destinationId": "74",
+                    "id": "78",
+                    "linkedRelationshipId": "47",
+                    "sourceId": "77",
+                    "technology": "JSON / HTTPS"
+                  },
+                  {
+                    "description": "Читає й записує",
+                    "destinationId": "82",
+                    "id": "83",
+                    "linkedRelationshipId": "48",
+                    "sourceId": "77",
+                    "technology": "SQL / TLS"
+                  },
+                  {
+                    "description": "Архівує квитанцію",
+                    "destinationId": "85",
+                    "id": "86",
+                    "linkedRelationshipId": "49",
+                    "sourceId": "77",
+                    "technology": "S3 / HTTPS"
+                  }
+                ],
+                "tags": "Container Instance"
+              }
+            ],
+            "description": "Обробляє запити",
+            "environment": "Production",
+            "id": "76",
+            "instances": "1",
+            "name": "Сервер застосунку",
+            "properties": {
+              "structurizr.dsl.identifier": "ed77b34f-ce8d-4c13-8296-44909462fbe7"
             },
-            "tags" : "Container Instance"
-          } ],
-          "description" : "Захищає квитанції",
-          "environment" : "Production",
-          "id" : "84",
-          "instances" : "1",
-          "name" : "Вузол архіву",
-          "properties" : {
-            "structurizr.dsl.identifier" : "c18a21bc-fac4-419b-866e-4d7be068ed18"
+            "tags": "Element,Deployment Node",
+            "technology": "Linux, JVM"
           },
-          "tags" : "Element,Deployment Node",
-          "technology" : "MinIO, Object Lock"
-        } ],
-        "description" : "Доступ за роллю API",
-        "environment" : "Production",
-        "id" : "80",
-        "instances" : "1",
-        "name" : "Сегмент даних",
-        "properties" : {
-          "structurizr.dsl.identifier" : "c9e32338-f78a-47a0-96cd-d59a05dc6dc0"
+          {
+            "children": [
+              {
+                "containerInstances": [
+                  {
+                    "containerId": "14",
+                    "environment": "Production",
+                    "id": "82",
+                    "instanceId": 1,
+                    "properties": {
+                      "structurizr.dsl.identifier": "2acc363d-aef5-4ad7-854c-f2b7d6bad45a"
+                    },
+                    "tags": "Container Instance"
+                  }
+                ],
+                "description": "Виконує транзакції",
+                "environment": "Production",
+                "id": "81",
+                "instances": "1",
+                "name": "Сервер БД",
+                "properties": {
+                  "structurizr.dsl.identifier": "5c3ba356-03f8-487a-a9bd-d32ae0a33f72"
+                },
+                "tags": "Element,Deployment Node",
+                "technology": "Linux, MariaDB"
+              },
+              {
+                "containerInstances": [
+                  {
+                    "containerId": "15",
+                    "environment": "Production",
+                    "id": "85",
+                    "instanceId": 1,
+                    "properties": {
+                      "structurizr.dsl.identifier": "2175f067-8a93-43ca-a019-b7e6e7b6240e"
+                    },
+                    "tags": "Container Instance"
+                  }
+                ],
+                "description": "Захищає квитанції",
+                "environment": "Production",
+                "id": "84",
+                "instances": "1",
+                "name": "Вузол архіву",
+                "properties": {
+                  "structurizr.dsl.identifier": "c18a21bc-fac4-419b-866e-4d7be068ed18"
+                },
+                "tags": "Element,Deployment Node",
+                "technology": "MinIO, Object Lock"
+              }
+            ],
+            "description": "Доступ за роллю API",
+            "environment": "Production",
+            "id": "80",
+            "instances": "1",
+            "name": "Сегмент даних",
+            "properties": {
+              "structurizr.dsl.identifier": "c9e32338-f78a-47a0-96cd-d59a05dc6dc0"
+            },
+            "tags": "Element,Deployment Node",
+            "technology": "VLAN"
+          }
+        ],
+        "description": "Серверна частина",
+        "environment": "Production",
+        "id": "75",
+        "instances": "1",
+        "name": "Приватна мережа",
+        "properties": {
+          "structurizr.dsl.identifier": "2ded0b77-a049-4d00-aba3-67d22fb964fa"
         },
-        "tags" : "Element,Deployment Node",
-        "technology" : "VLAN"
-      } ],
-      "description" : "Серверна частина",
-      "environment" : "Production",
-      "id" : "75",
-      "instances" : "1",
-      "name" : "Приватна мережа",
-      "properties" : {
-        "structurizr.dsl.identifier" : "2ded0b77-a049-4d00-aba3-67d22fb964fa"
-      },
-      "tags" : "Element,Deployment Node",
-      "technology" : "TCP/IP"
-    } ],
-    "people" : [ {
-      "description" : "Координує підготовку",
-      "id" : "1",
-      "name" : "Керівник заявки",
-      "properties" : {
-        "structurizr.dsl.identifier" : "lead"
-      },
-      "relationships" : [ {
-        "description" : "Розподіляє розділи",
-        "destinationId" : "12",
-        "id" : "27",
-        "sourceId" : "1",
-        "tags" : "Relationship",
-        "technology" : "Кабінет"
-      }, {
-        "description" : "Розподіляє розділи",
-        "destinationId" : "13",
-        "id" : "38",
-        "sourceId" : "1",
-        "tags" : "Relationship",
-        "technology" : "HTTPS"
-      } ],
-      "tags" : "Element,Person"
-    }, {
-      "description" : "Визначає умови конкурсу",
-      "id" : "2",
-      "name" : "Грантовий менеджер",
-      "properties" : {
-        "structurizr.dsl.identifier" : "manager"
-      },
-      "relationships" : [ {
-        "description" : "Задає вимоги",
-        "destinationId" : "12",
-        "id" : "28",
-        "sourceId" : "2",
-        "tags" : "Relationship",
-        "technology" : "Кабінет"
-      }, {
-        "description" : "Задає вимоги",
-        "destinationId" : "13",
-        "id" : "39",
-        "sourceId" : "2",
-        "tags" : "Relationship",
-        "technology" : "HTTPS"
-      } ],
-      "tags" : "Element,Person"
-    }, {
-      "description" : "Готує науковий розділ",
-      "id" : "3",
-      "name" : "Дослідник",
-      "properties" : {
-        "structurizr.dsl.identifier" : "author"
-      },
-      "relationships" : [ {
-        "description" : "Редагує розділ",
-        "destinationId" : "12",
-        "id" : "29",
-        "sourceId" : "3",
-        "tags" : "Relationship",
-        "technology" : "Редактор"
-      }, {
-        "description" : "Редагує розділ",
-        "destinationId" : "13",
-        "id" : "40",
-        "sourceId" : "3",
-        "tags" : "Relationship",
-        "technology" : "HTTPS"
-      } ],
-      "tags" : "Element,Person"
-    }, {
-      "description" : "Надає матеріали й підписує",
-      "id" : "4",
-      "name" : "Представник партнера",
-      "properties" : {
-        "structurizr.dsl.identifier" : "partner"
-      },
-      "relationships" : [ {
-        "description" : "Підписує пакет",
-        "destinationId" : "12",
-        "id" : "30",
-        "sourceId" : "4",
-        "tags" : "Relationship",
-        "technology" : "Кабінет"
-      }, {
-        "description" : "Підписує пакет",
-        "destinationId" : "13",
-        "id" : "41",
-        "sourceId" : "4",
-        "tags" : "Relationship",
-        "technology" : "HTTPS"
-      } ],
-      "tags" : "Element,Person"
-    }, {
-      "description" : "Уточнює бюджет",
-      "id" : "5",
-      "name" : "Фінансовий фахівець",
-      "properties" : {
-        "structurizr.dsl.identifier" : "fin"
-      },
-      "relationships" : [ {
-        "description" : "Уточнює суми",
-        "destinationId" : "12",
-        "id" : "31",
-        "sourceId" : "5",
-        "tags" : "Relationship",
-        "technology" : "Форма бюджету"
-      }, {
-        "description" : "Уточнює суми",
-        "destinationId" : "13",
-        "id" : "42",
-        "sourceId" : "5",
-        "tags" : "Relationship",
-        "technology" : "HTTPS"
-      } ],
-      "tags" : "Element,Person"
-    }, {
-      "description" : "Оцінює готовність",
-      "id" : "6",
-      "name" : "Внутрішній рецензент",
-      "properties" : {
-        "structurizr.dsl.identifier" : "rev"
-      },
-      "relationships" : [ {
-        "description" : "Подає висновок",
-        "destinationId" : "12",
-        "id" : "32",
-        "sourceId" : "6",
-        "tags" : "Relationship",
-        "technology" : "Кабінет"
-      }, {
-        "description" : "Подає висновок",
-        "destinationId" : "13",
-        "id" : "43",
-        "sourceId" : "6",
-        "tags" : "Relationship",
-        "technology" : "HTTPS"
-      } ],
-      "tags" : "Element,Person"
-    }, {
-      "description" : "Керує обліковими записами",
-      "id" : "7",
-      "name" : "Адміністратор",
-      "properties" : {
-        "structurizr.dsl.identifier" : "admin"
-      },
-      "relationships" : [ {
-        "description" : "Призначає ролі",
-        "destinationId" : "12",
-        "id" : "33",
-        "sourceId" : "7",
-        "tags" : "Relationship",
-        "technology" : "Панель керування"
-      }, {
-        "description" : "Призначає ролі",
-        "destinationId" : "13",
-        "id" : "44",
-        "sourceId" : "7",
-        "tags" : "Relationship",
-        "technology" : "HTTPS"
-      } ],
-      "tags" : "Element,Person"
-    } ],
-    "softwareSystems" : [ {
-      "description" : "Публікує умови й шаблони",
-      "documentation" : { },
-      "id" : "8",
-      "name" : "Портал конкурсу",
-      "properties" : {
-        "structurizr.dsl.identifier" : "portal"
-      },
-      "tags" : "Element,Software System,External"
-    }, {
-      "description" : "Надає дані профілю",
-      "documentation" : { },
-      "id" : "9",
-      "name" : "ORCID",
-      "properties" : {
-        "structurizr.dsl.identifier" : "orcid"
-      },
-      "tags" : "Element,Software System,External"
-    }, {
-      "description" : "Накладає й перевіряє підпис",
-      "documentation" : { },
-      "id" : "10",
-      "name" : "Сервіс КЕП",
-      "properties" : {
-        "structurizr.dsl.identifier" : "kep"
-      },
-      "tags" : "Element,Software System,External"
-    }, {
-      "description" : "Зберігає файли партнерів",
-      "documentation" : { },
-      "id" : "11",
-      "name" : "Хмарне сховище",
-      "properties" : {
-        "structurizr.dsl.identifier" : "cloud"
-      },
-      "tags" : "Element,Software System,External"
-    }, {
-      "containers" : [ {
-        "description" : "Форми учасників",
-        "documentation" : { },
-        "id" : "13",
-        "name" : "Вебінтерфейс",
-        "properties" : {
-          "structurizr.dsl.identifier" : "web"
+        "tags": "Element,Deployment Node",
+        "technology": "TCP/IP"
+      }
+    ],
+    "people": [
+      {
+        "description": "Координує підготовку",
+        "id": "1",
+        "name": "Керівник заявки",
+        "properties": {
+          "structurizr.dsl.identifier": "lead"
         },
-        "relationships" : [ {
-          "description" : "Показує результат",
-          "destinationId" : "4",
-          "id" : "45",
-          "sourceId" : "13",
-          "tags" : "Relationship",
-          "technology" : "Екран"
-        }, {
-          "description" : "Передає запити",
-          "destinationId" : "16",
-          "id" : "46",
-          "sourceId" : "13",
-          "tags" : "Relationship",
-          "technology" : "JSON / HTTPS"
-        }, {
-          "description" : "Подає запит",
-          "destinationId" : "17",
-          "id" : "54",
-          "sourceId" : "13",
-          "tags" : "Relationship",
-          "technology" : "HTTPS"
-        } ],
-        "tags" : "Element,Container,Browser",
-        "technology" : "TypeScript, React"
-      }, {
-        "description" : "Вісім таблиць заявки",
-        "documentation" : { },
-        "id" : "14",
-        "name" : "База заявок",
-        "properties" : {
-          "structurizr.dsl.identifier" : "db"
-        },
-        "tags" : "Element,Container,Database",
-        "technology" : "MariaDB, InnoDB"
-      }, {
-        "description" : "Докази перевірки КЕП",
-        "documentation" : { },
-        "id" : "15",
-        "name" : "Архів квитанцій",
-        "properties" : {
-          "structurizr.dsl.identifier" : "vault"
-        },
-        "tags" : "Element,Container,Storage",
-        "technology" : "S3 Object Lock"
-      }, {
-        "components" : [ {
-          "description" : "Перевіряє роль і доступ",
-          "documentation" : { },
-          "group" : "Представлення",
-          "id" : "17",
-          "name" : "Вхід і маршрути",
-          "properties" : {
-            "structurizr.dsl.identifier" : "gate"
+        "relationships": [
+          {
+            "description": "Розподіляє розділи",
+            "destinationId": "12",
+            "id": "27",
+            "sourceId": "1",
+            "tags": "Relationship",
+            "technology": "Кабінет"
           },
-          "relationships" : [ {
-            "description" : "Передає дію",
-            "destinationId" : "18",
-            "id" : "55",
-            "sourceId" : "17",
-            "tags" : "Relationship",
-            "technology" : "Java"
-          }, {
-            "description" : "Подає зміни",
-            "destinationId" : "19",
-            "id" : "56",
-            "sourceId" : "17",
-            "tags" : "Relationship",
-            "technology" : "Java"
-          }, {
-            "description" : "Передає згоду",
-            "destinationId" : "20",
-            "id" : "57",
-            "sourceId" : "17",
-            "tags" : "Relationship",
-            "technology" : "Java"
-          } ],
-          "tags" : "Element,Component",
-          "technology" : "Spring MVC"
-        }, {
-          "description" : "Контролює готовність",
-          "documentation" : { },
-          "group" : "Застосунок і домен",
-          "id" : "18",
-          "name" : "Супровід заявки",
-          "properties" : {
-            "structurizr.dsl.identifier" : "manage"
-          },
-          "relationships" : [ {
-            "description" : "Запитує умови",
-            "destinationId" : "21",
-            "id" : "58",
-            "sourceId" : "18",
-            "tags" : "Relationship",
-            "technology" : "Java"
-          }, {
-            "description" : "Надає файл",
-            "destinationId" : "22",
-            "id" : "59",
-            "sourceId" : "18",
-            "tags" : "Relationship",
-            "technology" : "Java"
-          }, {
-            "description" : "Оновлює стан",
-            "destinationId" : "23",
-            "id" : "60",
-            "sourceId" : "18",
-            "tags" : "Relationship",
-            "technology" : "Java"
-          } ],
-          "tags" : "Element,Component",
-          "technology" : "Java"
-        }, {
-          "description" : "Перевіряє текст розділу",
-          "documentation" : { },
-          "group" : "Застосунок і домен",
-          "id" : "19",
-          "name" : "Редагування",
-          "properties" : {
-            "structurizr.dsl.identifier" : "edit"
-          },
-          "relationships" : [ {
-            "description" : "Зберігає текст",
-            "destinationId" : "23",
-            "id" : "61",
-            "sourceId" : "19",
-            "tags" : "Relationship",
-            "technology" : "Java"
-          }, {
-            "description" : "Імпортує дані",
-            "destinationId" : "24",
-            "id" : "62",
-            "sourceId" : "19",
-            "tags" : "Relationship",
-            "technology" : "Java"
-          } ],
-          "tags" : "Element,Component",
-          "technology" : "Java"
-        }, {
-          "description" : "Фіксує фінальну версію",
-          "documentation" : { },
-          "group" : "Застосунок і домен",
-          "id" : "20",
-          "name" : "Підписання",
-          "properties" : {
-            "structurizr.dsl.identifier" : "sign"
-          },
-          "relationships" : [ {
-            "description" : "Фіксує версію",
-            "destinationId" : "23",
-            "id" : "63",
-            "sourceId" : "20",
-            "tags" : "Relationship",
-            "technology" : "Java"
-          }, {
-            "description" : "Запитує КЕП",
-            "destinationId" : "25",
-            "id" : "64",
-            "sourceId" : "20",
-            "tags" : "Relationship",
-            "technology" : "Java"
-          }, {
-            "description" : "Архівує доказ",
-            "destinationId" : "26",
-            "id" : "65",
-            "sourceId" : "20",
-            "tags" : "Relationship",
-            "technology" : "Java"
-          } ],
-          "tags" : "Element,Component",
-          "technology" : "Java"
-        }, {
-          "description" : "Імпортує шаблони",
-          "documentation" : { },
-          "group" : "Інфраструктура",
-          "id" : "21",
-          "name" : "Адаптер конкурсу",
-          "properties" : {
-            "structurizr.dsl.identifier" : "calls"
-          },
-          "relationships" : [ {
-            "description" : "Читає умови",
-            "destinationId" : "8",
-            "id" : "66",
-            "sourceId" : "21",
-            "tags" : "Relationship",
-            "technology" : "HTTPS"
-          } ],
-          "tags" : "Element,Component",
-          "technology" : "HTTP Client"
-        }, {
-          "description" : "Передає документи",
-          "documentation" : { },
-          "group" : "Інфраструктура",
-          "id" : "22",
-          "name" : "Адаптер файлів",
-          "properties" : {
-            "structurizr.dsl.identifier" : "files"
-          },
-          "relationships" : [ {
-            "description" : "Передає файл",
-            "destinationId" : "11",
-            "id" : "67",
-            "sourceId" : "22",
-            "tags" : "Relationship",
-            "technology" : "HTTPS"
-          } ],
-          "tags" : "Element,Component",
-          "technology" : "HTTP Client"
-        }, {
-          "description" : "Виконує транзакції",
-          "documentation" : { },
-          "group" : "Інфраструктура",
-          "id" : "23",
-          "name" : "Сховище заявок",
-          "properties" : {
-            "structurizr.dsl.identifier" : "repo"
-          },
-          "relationships" : [ {
-            "description" : "Записує дані",
-            "destinationId" : "14",
-            "id" : "68",
-            "sourceId" : "23",
-            "tags" : "Relationship",
-            "technology" : "SQL / TLS"
-          } ],
-          "tags" : "Element,Component",
-          "technology" : "JDBC"
-        }, {
-          "description" : "Читає профіль",
-          "documentation" : { },
-          "group" : "Інфраструктура",
-          "id" : "24",
-          "name" : "Адаптер ORCID",
-          "properties" : {
-            "structurizr.dsl.identifier" : "profile"
-          },
-          "relationships" : [ {
-            "description" : "Читає дані",
-            "destinationId" : "9",
-            "id" : "69",
-            "sourceId" : "24",
-            "tags" : "Relationship",
-            "technology" : "HTTPS"
-          } ],
-          "tags" : "Element,Component",
-          "technology" : "HTTP Client"
-        }, {
-          "description" : "Отримує підпис",
-          "documentation" : { },
-          "group" : "Інфраструктура",
-          "id" : "25",
-          "name" : "Адаптер КЕП",
-          "properties" : {
-            "structurizr.dsl.identifier" : "cert"
-          },
-          "relationships" : [ {
-            "description" : "Накладає КЕП",
-            "destinationId" : "10",
-            "id" : "70",
-            "sourceId" : "25",
-            "tags" : "Relationship",
-            "technology" : "HTTPS"
-          } ],
-          "tags" : "Element,Component",
-          "technology" : "HTTP Client"
-        }, {
-          "description" : "Фіксує доказ перевірки",
-          "documentation" : { },
-          "group" : "Інфраструктура",
-          "id" : "26",
-          "name" : "Архівування квитанцій",
-          "properties" : {
-            "structurizr.dsl.identifier" : "audit"
-          },
-          "relationships" : [ {
-            "description" : "Пише квитанцію",
-            "destinationId" : "15",
-            "id" : "71",
-            "sourceId" : "26",
-            "tags" : "Relationship",
-            "technology" : "S3 / HTTPS"
-          } ],
-          "tags" : "Element,Component",
-          "technology" : "S3 SDK"
-        } ],
-        "description" : "Застосовує правила заявки",
-        "documentation" : { },
-        "id" : "16",
-        "name" : "API заявок",
-        "properties" : {
-          "structurizr.dsl.identifier" : "api"
-        },
-        "relationships" : [ {
-          "description" : "Повертає стан",
-          "destinationId" : "13",
-          "id" : "47",
-          "sourceId" : "16",
-          "tags" : "Relationship",
-          "technology" : "JSON / HTTPS"
-        }, {
-          "description" : "Читає й записує",
-          "destinationId" : "14",
-          "id" : "48",
-          "sourceId" : "16",
-          "tags" : "Relationship",
-          "technology" : "SQL / TLS"
-        }, {
-          "description" : "Архівує квитанцію",
-          "destinationId" : "15",
-          "id" : "49",
-          "sourceId" : "16",
-          "tags" : "Relationship",
-          "technology" : "S3 / HTTPS"
-        }, {
-          "description" : "Читає умови",
-          "destinationId" : "8",
-          "id" : "50",
-          "sourceId" : "16",
-          "tags" : "Relationship",
-          "technology" : "GET / HTTPS"
-        }, {
-          "description" : "Читає профіль",
-          "destinationId" : "9",
-          "id" : "51",
-          "sourceId" : "16",
-          "tags" : "Relationship",
-          "technology" : "GET / HTTPS"
-        }, {
-          "description" : "Підписує пакет",
-          "destinationId" : "10",
-          "id" : "52",
-          "sourceId" : "16",
-          "tags" : "Relationship",
-          "technology" : "HTTPS"
-        }, {
-          "description" : "Передає файли",
-          "destinationId" : "11",
-          "id" : "53",
-          "sourceId" : "16",
-          "tags" : "Relationship",
-          "technology" : "HTTPS"
-        } ],
-        "tags" : "Element,Container",
-        "technology" : "Java, Spring Boot"
-      } ],
-      "description" : "Координує підготовку грантових заявок",
-      "documentation" : {
-        "decisions" : [ {
-          "content" : "# 1. Архітектурний стиль системи та API\n\nDate: 2026-12-18\n\n## Status\n\nAccepted\n\n## Context\n\nУ бюджеті змінюється сума, а пов’язаний розділ потребує повторної перевірки. Під час підписання етап заявки й фінальна версія мають змінюватися разом.\n\n## Decision\n\nКлієнт-серверна система з одним модульним монолітом API. Усередині виділено представлення, застосунок і домен, інфраструктуру. Браузер очікує відповіді API, а інтеграції ізольовано в адаптерах.\n\n## Alternatives\n\nОкремі сервіси бюджету, розділів і підпису потребували б узгодження розподілених змін. Один модуль без меж змішав би правила з кодом інтеграцій.\n\n## Consequences\n\nЛокальна транзакція спрощує перевірку узгодженості. Для зміни одного модуля доводиться розгортати весь API. Вплив на QR-01 оцінює навантажувальний тест.\n",
-          "date" : "2026-12-18T00:00:00Z",
-          "format" : "Markdown",
-          "id" : "1",
-          "status" : "Accepted",
-          "title" : "Архітектурний стиль системи та API"
-        }, {
-          "content" : "# 2. Збереження стану та версії заявки\n\nDate: 2026-12-18\n\n## Status\n\nAccepted\n\n## Context\n\nУ ЛР № 4 таблиці snapshots і applications пов’язані зовнішнім ключем. Повторний запит після втрати відповіді може спричинити дублювання.\n\n## Decision\n\nСховищеЗаявок блокує рядок заявки, повторно перевіряє етап і хеш, створює версію та змінює етап в одній транзакції InnoDB. Повтор для вже підписаного пакета повертає його номер.\n\n## Alternatives\n\nДві незалежні операції запису залишають ризик часткового оновлення. Окрема БД версій ускладнює узгодження.\n\n## Consequences\n\nЗа помилки СКБД обидві зміни відкочуються. Пара application_id і version_no унікальна. Сервіс КЕП викликається до блокування рядка.\n",
-          "date" : "2026-12-18T00:00:00Z",
-          "format" : "Markdown",
-          "id" : "2",
-          "status" : "Accepted",
-          "title" : "Збереження стану та версії заявки"
-        }, {
-          "content" : "# 3. Перевірка КЕП і збереження квитанцій\n\nDate: 2026-12-18\n\n## Status\n\nAccepted\n\n## Context\n\nПоле created_by_id задає автора версії, а signed_at — час завершення. За кількох підписантів цих полів недостатньо, щоб відтворити дії кожного.\n\n## Decision\n\nАдаптер КЕП перевіряє відповідь сервісу. API зберігає квитанцію з ідентифікатором користувача, часом, результатом і хешем пакета під незмінним ключем. Фіналізація можлива після підтвердження з архіву.\n\n## Alternatives\n\nЗберігати лише останнього підписанта або розширити БД окремою таблицею подій. Перший варіант втрачає історію, другий потребує міграції.\n\n## Consequences\n\nКвитанція може існувати після відкочування SQL. Під час повтору API звіряє ключ спроби й хеш. Лише запис у snapshots зі статусом signed засвідчує фіналізацію.\n",
-          "date" : "2026-12-18T00:00:00Z",
-          "format" : "Markdown",
-          "id" : "3",
-          "status" : "Accepted",
-          "title" : "Перевірка КЕП і збереження квитанцій"
-        }, {
-          "content" : "# 4. Зовнішні дані й відновлення після збою\n\nDate: 2026-12-18\n\n## Status\n\nAccepted\n\n## Context\n\nЗбій ORCID не повинен знищувати чернетку. Файли понад ліміт мають залишатися у зовнішньому сховищі.\n\n## Decision\n\nАдаптер ORCID використовує запити читання. Редактор додає тільки вибрані дані після успішної відповіді. Адаптер файлів передає матеріали до ES-03 і повертає перевірену адресу.\n\n## Alternatives\n\nЗапитувати ORCID під час кожного збереження або зберігати всі файли в БД. Це посилює залежність від реєстру й порушує CON-03 для великих файлів.\n\n## Consequences\n\nПісля тайм-ауту зберігаються попередні відомості та ручні правки. Для недоступного сховища інтерфейс показує помилку й дозволяє повторити передавання.\n",
-          "date" : "2026-12-18T00:00:00Z",
-          "format" : "Markdown",
-          "id" : "4",
-          "status" : "Accepted",
-          "title" : "Зовнішні дані й відновлення після збою"
-        } ],
-        "sections" : [ {
-          "content" : "# Архітектура GrantSync\n\nСім ролей готують грантову заявку. Керівник призначає виконавців, менеджер задає умови конкурсу, дослідник заповнює розділ, а фінансовий фахівець перевіряє бюджет. Рецензент оцінює готовність, представник партнера підписує пакет, адміністратор керує правами.\n\n## Межі та дані\n\nВебінтерфейс передає запити до API. За межами системи працюють портал конкурсу, ORCID, сервіс КЕП і хмарне сховище. API перевіряє доступ, керує станом заявки та ізолює зовнішні виклики за допомогою адаптерів. MariaDB зберігає заявки й версії. В архіві залишається підтвердження перевірки підпису.\n\n## Сценарій UC-12\n\nПісля вибору пакета API перевіряє права та готовність заявки. Представник окремо підтверджує підписання. API запитує підпис і перевірку КЕП, записує квитанцію й фіксує нову версію в транзакції. Якщо обов’язкових підписів бракує, фінальну версію не створюють. Повторний запит для вже підписаного пакета повертає його номер.\n\n## Розгортання\n\nБраузер працює на пристрої учасника. У приватній мережі сервер застосунку виконує API. Тільки API має доступ до бази й архіву. Docker у лабораторному середовищі запускає Structurizr для перегляду моделі.\n",
-          "filename" : "01-overview.md",
-          "format" : "Markdown",
-          "order" : 1,
-          "title" : ""
-        } ]
+          {
+            "description": "Розподіляє розділи",
+            "destinationId": "13",
+            "id": "38",
+            "sourceId": "1",
+            "tags": "Relationship",
+            "technology": "HTTPS"
+          }
+        ],
+        "tags": "Element,Person"
       },
-      "id" : "12",
-      "name" : "GrantSync",
-      "properties" : {
-        "structurizr.dsl.identifier" : "gs"
+      {
+        "description": "Визначає умови конкурсу",
+        "id": "2",
+        "name": "Грантовий менеджер",
+        "properties": {
+          "structurizr.dsl.identifier": "manager"
+        },
+        "relationships": [
+          {
+            "description": "Задає вимоги",
+            "destinationId": "12",
+            "id": "28",
+            "sourceId": "2",
+            "tags": "Relationship",
+            "technology": "Кабінет"
+          },
+          {
+            "description": "Задає вимоги",
+            "destinationId": "13",
+            "id": "39",
+            "sourceId": "2",
+            "tags": "Relationship",
+            "technology": "HTTPS"
+          }
+        ],
+        "tags": "Element,Person"
       },
-      "relationships" : [ {
-        "description" : "Отримує умови",
-        "destinationId" : "8",
-        "id" : "34",
-        "sourceId" : "12",
-        "tags" : "Relationship",
-        "technology" : "Імпорт"
-      }, {
-        "description" : "Читає профіль",
-        "destinationId" : "9",
-        "id" : "35",
-        "sourceId" : "12",
-        "tags" : "Relationship",
-        "technology" : "Запит"
-      }, {
-        "description" : "Запитує підпис",
-        "destinationId" : "10",
-        "id" : "36",
-        "sourceId" : "12",
-        "tags" : "Relationship",
-        "technology" : "Підписання"
-      }, {
-        "description" : "Передає файли",
-        "destinationId" : "11",
-        "id" : "37",
-        "sourceId" : "12",
-        "tags" : "Relationship",
-        "technology" : "Обмін"
-      } ],
-      "tags" : "Element,Software System"
-    } ]
+      {
+        "description": "Готує науковий розділ",
+        "id": "3",
+        "name": "Дослідник",
+        "properties": {
+          "structurizr.dsl.identifier": "author"
+        },
+        "relationships": [
+          {
+            "description": "Редагує розділ",
+            "destinationId": "12",
+            "id": "29",
+            "sourceId": "3",
+            "tags": "Relationship",
+            "technology": "Редактор"
+          },
+          {
+            "description": "Редагує розділ",
+            "destinationId": "13",
+            "id": "40",
+            "sourceId": "3",
+            "tags": "Relationship",
+            "technology": "HTTPS"
+          }
+        ],
+        "tags": "Element,Person"
+      },
+      {
+        "description": "Надає матеріали й підписує",
+        "id": "4",
+        "name": "Представник партнера",
+        "properties": {
+          "structurizr.dsl.identifier": "partner"
+        },
+        "relationships": [
+          {
+            "description": "Підписує пакет",
+            "destinationId": "12",
+            "id": "30",
+            "sourceId": "4",
+            "tags": "Relationship",
+            "technology": "Кабінет"
+          },
+          {
+            "description": "Підписує пакет",
+            "destinationId": "13",
+            "id": "41",
+            "sourceId": "4",
+            "tags": "Relationship",
+            "technology": "HTTPS"
+          }
+        ],
+        "tags": "Element,Person"
+      },
+      {
+        "description": "Уточнює бюджет",
+        "id": "5",
+        "name": "Фінансовий фахівець",
+        "properties": {
+          "structurizr.dsl.identifier": "fin"
+        },
+        "relationships": [
+          {
+            "description": "Уточнює суми",
+            "destinationId": "12",
+            "id": "31",
+            "sourceId": "5",
+            "tags": "Relationship",
+            "technology": "Форма бюджету"
+          },
+          {
+            "description": "Уточнює суми",
+            "destinationId": "13",
+            "id": "42",
+            "sourceId": "5",
+            "tags": "Relationship",
+            "technology": "HTTPS"
+          }
+        ],
+        "tags": "Element,Person"
+      },
+      {
+        "description": "Оцінює готовність",
+        "id": "6",
+        "name": "Внутрішній рецензент",
+        "properties": {
+          "structurizr.dsl.identifier": "rev"
+        },
+        "relationships": [
+          {
+            "description": "Подає висновок",
+            "destinationId": "12",
+            "id": "32",
+            "sourceId": "6",
+            "tags": "Relationship",
+            "technology": "Кабінет"
+          },
+          {
+            "description": "Подає висновок",
+            "destinationId": "13",
+            "id": "43",
+            "sourceId": "6",
+            "tags": "Relationship",
+            "technology": "HTTPS"
+          }
+        ],
+        "tags": "Element,Person"
+      },
+      {
+        "description": "Керує обліковими записами",
+        "id": "7",
+        "name": "Адміністратор",
+        "properties": {
+          "structurizr.dsl.identifier": "admin"
+        },
+        "relationships": [
+          {
+            "description": "Призначає ролі",
+            "destinationId": "12",
+            "id": "33",
+            "sourceId": "7",
+            "tags": "Relationship",
+            "technology": "Панель керування"
+          },
+          {
+            "description": "Призначає ролі",
+            "destinationId": "13",
+            "id": "44",
+            "sourceId": "7",
+            "tags": "Relationship",
+            "technology": "HTTPS"
+          }
+        ],
+        "tags": "Element,Person"
+      }
+    ],
+    "softwareSystems": [
+      {
+        "description": "Публікує умови й шаблони",
+        "documentation": {},
+        "id": "8",
+        "name": "Портал конкурсу",
+        "properties": {
+          "structurizr.dsl.identifier": "portal"
+        },
+        "tags": "Element,Software System,External"
+      },
+      {
+        "description": "Надає дані профілю",
+        "documentation": {},
+        "id": "9",
+        "name": "ORCID",
+        "properties": {
+          "structurizr.dsl.identifier": "orcid"
+        },
+        "tags": "Element,Software System,External"
+      },
+      {
+        "description": "Накладає й перевіряє підпис",
+        "documentation": {},
+        "id": "10",
+        "name": "Сервіс КЕП",
+        "properties": {
+          "structurizr.dsl.identifier": "kep"
+        },
+        "tags": "Element,Software System,External"
+      },
+      {
+        "description": "Зберігає файли партнерів",
+        "documentation": {},
+        "id": "11",
+        "name": "Хмарне сховище",
+        "properties": {
+          "structurizr.dsl.identifier": "cloud"
+        },
+        "tags": "Element,Software System,External"
+      },
+      {
+        "containers": [
+          {
+            "description": "Форми учасників",
+            "documentation": {},
+            "id": "13",
+            "name": "Вебінтерфейс",
+            "properties": {
+              "structurizr.dsl.identifier": "web"
+            },
+            "relationships": [
+              {
+                "description": "Показує результат",
+                "destinationId": "4",
+                "id": "45",
+                "sourceId": "13",
+                "tags": "Relationship",
+                "technology": "Екран"
+              },
+              {
+                "description": "Передає запити",
+                "destinationId": "16",
+                "id": "46",
+                "sourceId": "13",
+                "tags": "Relationship",
+                "technology": "JSON / HTTPS"
+              },
+              {
+                "description": "Подає запит",
+                "destinationId": "17",
+                "id": "54",
+                "sourceId": "13",
+                "tags": "Relationship",
+                "technology": "HTTPS"
+              }
+            ],
+            "tags": "Element,Container,Browser",
+            "technology": "TypeScript, React"
+          },
+          {
+            "description": "Вісім таблиць заявки",
+            "documentation": {},
+            "id": "14",
+            "name": "База заявок",
+            "properties": {
+              "structurizr.dsl.identifier": "db"
+            },
+            "tags": "Element,Container,Database",
+            "technology": "MariaDB, InnoDB"
+          },
+          {
+            "description": "Докази перевірки КЕП",
+            "documentation": {},
+            "id": "15",
+            "name": "Архів квитанцій",
+            "properties": {
+              "structurizr.dsl.identifier": "vault"
+            },
+            "tags": "Element,Container,Storage",
+            "technology": "S3 Object Lock"
+          },
+          {
+            "components": [
+              {
+                "description": "Перевіряє роль і доступ",
+                "documentation": {},
+                "group": "Представлення",
+                "id": "17",
+                "name": "Вхід і маршрути",
+                "properties": {
+                  "structurizr.dsl.identifier": "gate"
+                },
+                "relationships": [
+                  {
+                    "description": "Передає дію",
+                    "destinationId": "18",
+                    "id": "55",
+                    "sourceId": "17",
+                    "tags": "Relationship",
+                    "technology": "Java"
+                  },
+                  {
+                    "description": "Подає зміни",
+                    "destinationId": "19",
+                    "id": "56",
+                    "sourceId": "17",
+                    "tags": "Relationship",
+                    "technology": "Java"
+                  },
+                  {
+                    "description": "Передає згоду",
+                    "destinationId": "20",
+                    "id": "57",
+                    "sourceId": "17",
+                    "tags": "Relationship",
+                    "technology": "Java"
+                  }
+                ],
+                "tags": "Element,Component",
+                "technology": "Spring MVC"
+              },
+              {
+                "description": "Контролює готовність",
+                "documentation": {},
+                "group": "Застосунок і домен",
+                "id": "18",
+                "name": "Супровід заявки",
+                "properties": {
+                  "structurizr.dsl.identifier": "manage"
+                },
+                "relationships": [
+                  {
+                    "description": "Запитує умови",
+                    "destinationId": "21",
+                    "id": "58",
+                    "sourceId": "18",
+                    "tags": "Relationship",
+                    "technology": "Java"
+                  },
+                  {
+                    "description": "Надає файл",
+                    "destinationId": "22",
+                    "id": "59",
+                    "sourceId": "18",
+                    "tags": "Relationship",
+                    "technology": "Java"
+                  },
+                  {
+                    "description": "Оновлює стан",
+                    "destinationId": "23",
+                    "id": "60",
+                    "sourceId": "18",
+                    "tags": "Relationship",
+                    "technology": "Java"
+                  }
+                ],
+                "tags": "Element,Component",
+                "technology": "Java"
+              },
+              {
+                "description": "Перевіряє текст розділу",
+                "documentation": {},
+                "group": "Застосунок і домен",
+                "id": "19",
+                "name": "Редагування",
+                "properties": {
+                  "structurizr.dsl.identifier": "edit"
+                },
+                "relationships": [
+                  {
+                    "description": "Зберігає текст",
+                    "destinationId": "23",
+                    "id": "61",
+                    "sourceId": "19",
+                    "tags": "Relationship",
+                    "technology": "Java"
+                  },
+                  {
+                    "description": "Імпортує дані",
+                    "destinationId": "24",
+                    "id": "62",
+                    "sourceId": "19",
+                    "tags": "Relationship",
+                    "technology": "Java"
+                  }
+                ],
+                "tags": "Element,Component",
+                "technology": "Java"
+              },
+              {
+                "description": "Фіксує фінальну версію",
+                "documentation": {},
+                "group": "Застосунок і домен",
+                "id": "20",
+                "name": "Підписання",
+                "properties": {
+                  "structurizr.dsl.identifier": "sign"
+                },
+                "relationships": [
+                  {
+                    "description": "Фіксує версію",
+                    "destinationId": "23",
+                    "id": "63",
+                    "sourceId": "20",
+                    "tags": "Relationship",
+                    "technology": "Java"
+                  },
+                  {
+                    "description": "Запитує КЕП",
+                    "destinationId": "25",
+                    "id": "64",
+                    "sourceId": "20",
+                    "tags": "Relationship",
+                    "technology": "Java"
+                  },
+                  {
+                    "description": "Архівує доказ",
+                    "destinationId": "26",
+                    "id": "65",
+                    "sourceId": "20",
+                    "tags": "Relationship",
+                    "technology": "Java"
+                  }
+                ],
+                "tags": "Element,Component",
+                "technology": "Java"
+              },
+              {
+                "description": "Імпортує шаблони",
+                "documentation": {},
+                "group": "Інфраструктура",
+                "id": "21",
+                "name": "Адаптер конкурсу",
+                "properties": {
+                  "structurizr.dsl.identifier": "calls"
+                },
+                "relationships": [
+                  {
+                    "description": "Читає умови",
+                    "destinationId": "8",
+                    "id": "66",
+                    "sourceId": "21",
+                    "tags": "Relationship",
+                    "technology": "HTTPS"
+                  }
+                ],
+                "tags": "Element,Component",
+                "technology": "HTTP Client"
+              },
+              {
+                "description": "Передає документи",
+                "documentation": {},
+                "group": "Інфраструктура",
+                "id": "22",
+                "name": "Адаптер файлів",
+                "properties": {
+                  "structurizr.dsl.identifier": "files"
+                },
+                "relationships": [
+                  {
+                    "description": "Передає файл",
+                    "destinationId": "11",
+                    "id": "67",
+                    "sourceId": "22",
+                    "tags": "Relationship",
+                    "technology": "HTTPS"
+                  }
+                ],
+                "tags": "Element,Component",
+                "technology": "HTTP Client"
+              },
+              {
+                "description": "Виконує транзакції",
+                "documentation": {},
+                "group": "Інфраструктура",
+                "id": "23",
+                "name": "Сховище заявок",
+                "properties": {
+                  "structurizr.dsl.identifier": "repo"
+                },
+                "relationships": [
+                  {
+                    "description": "Записує дані",
+                    "destinationId": "14",
+                    "id": "68",
+                    "sourceId": "23",
+                    "tags": "Relationship",
+                    "technology": "SQL / TLS"
+                  }
+                ],
+                "tags": "Element,Component",
+                "technology": "JDBC"
+              },
+              {
+                "description": "Читає профіль",
+                "documentation": {},
+                "group": "Інфраструктура",
+                "id": "24",
+                "name": "Адаптер ORCID",
+                "properties": {
+                  "structurizr.dsl.identifier": "profile"
+                },
+                "relationships": [
+                  {
+                    "description": "Читає дані",
+                    "destinationId": "9",
+                    "id": "69",
+                    "sourceId": "24",
+                    "tags": "Relationship",
+                    "technology": "HTTPS"
+                  }
+                ],
+                "tags": "Element,Component",
+                "technology": "HTTP Client"
+              },
+              {
+                "description": "Отримує підпис",
+                "documentation": {},
+                "group": "Інфраструктура",
+                "id": "25",
+                "name": "Адаптер КЕП",
+                "properties": {
+                  "structurizr.dsl.identifier": "cert"
+                },
+                "relationships": [
+                  {
+                    "description": "Накладає КЕП",
+                    "destinationId": "10",
+                    "id": "70",
+                    "sourceId": "25",
+                    "tags": "Relationship",
+                    "technology": "HTTPS"
+                  }
+                ],
+                "tags": "Element,Component",
+                "technology": "HTTP Client"
+              },
+              {
+                "description": "Фіксує доказ перевірки",
+                "documentation": {},
+                "group": "Інфраструктура",
+                "id": "26",
+                "name": "Архівування квитанцій",
+                "properties": {
+                  "structurizr.dsl.identifier": "audit"
+                },
+                "relationships": [
+                  {
+                    "description": "Пише квитанцію",
+                    "destinationId": "15",
+                    "id": "71",
+                    "sourceId": "26",
+                    "tags": "Relationship",
+                    "technology": "S3 / HTTPS"
+                  }
+                ],
+                "tags": "Element,Component",
+                "technology": "S3 SDK"
+              }
+            ],
+            "description": "Застосовує правила заявки",
+            "documentation": {},
+            "id": "16",
+            "name": "API заявок",
+            "properties": {
+              "structurizr.dsl.identifier": "api"
+            },
+            "relationships": [
+              {
+                "description": "Повертає стан",
+                "destinationId": "13",
+                "id": "47",
+                "sourceId": "16",
+                "tags": "Relationship",
+                "technology": "JSON / HTTPS"
+              },
+              {
+                "description": "Читає й записує",
+                "destinationId": "14",
+                "id": "48",
+                "sourceId": "16",
+                "tags": "Relationship",
+                "technology": "SQL / TLS"
+              },
+              {
+                "description": "Архівує квитанцію",
+                "destinationId": "15",
+                "id": "49",
+                "sourceId": "16",
+                "tags": "Relationship",
+                "technology": "S3 / HTTPS"
+              },
+              {
+                "description": "Читає умови",
+                "destinationId": "8",
+                "id": "50",
+                "sourceId": "16",
+                "tags": "Relationship",
+                "technology": "GET / HTTPS"
+              },
+              {
+                "description": "Читає профіль",
+                "destinationId": "9",
+                "id": "51",
+                "sourceId": "16",
+                "tags": "Relationship",
+                "technology": "GET / HTTPS"
+              },
+              {
+                "description": "Підписує пакет",
+                "destinationId": "10",
+                "id": "52",
+                "sourceId": "16",
+                "tags": "Relationship",
+                "technology": "HTTPS"
+              },
+              {
+                "description": "Передає файли",
+                "destinationId": "11",
+                "id": "53",
+                "sourceId": "16",
+                "tags": "Relationship",
+                "technology": "HTTPS"
+              }
+            ],
+            "tags": "Element,Container",
+            "technology": "Java, Spring Boot"
+          }
+        ],
+        "description": "Координує підготовку грантових заявок",
+        "documentation": {
+          "decisions": [
+            {
+              "content": "# 1. Архітектурний стиль системи та API\n\nDate: 2026-12-18\n\n## Status\n\nAccepted\n\n## Context\n\nУ бюджеті змінюється сума, а пов’язаний розділ потребує повторної перевірки. Під час підписання етап заявки й фінальна версія мають змінюватися разом.\n\n## Decision\n\nКлієнт-серверна система з одним модульним монолітом API. Усередині виділено представлення, застосунок і домен, інфраструктуру. Браузер очікує відповіді API, а інтеграції ізольовано в адаптерах.\n\n## Alternatives\n\nОкремі сервіси бюджету, розділів і підпису потребували б узгодження розподілених змін. Один модуль без меж змішав би правила з кодом інтеграцій.\n\n## Consequences\n\nЛокальна транзакція спрощує перевірку узгодженості. Для зміни одного модуля доводиться розгортати весь API. Вплив на QR-01 оцінює навантажувальний тест.\n",
+              "date": "2026-12-18T00:00:00Z",
+              "format": "Markdown",
+              "id": "1",
+              "status": "Accepted",
+              "title": "Архітектурний стиль системи та API"
+            },
+            {
+              "content": "# 2. Збереження стану та версії заявки\n\nDate: 2026-12-18\n\n## Status\n\nAccepted\n\n## Context\n\nУ ЛР № 4 таблиці snapshots і applications пов’язані зовнішнім ключем. Повторний запит після втрати відповіді може спричинити дублювання.\n\n## Decision\n\nСховищеЗаявок блокує рядок заявки, повторно перевіряє етап і хеш, створює версію та змінює етап в одній транзакції InnoDB. Повтор для вже підписаного пакета повертає його номер.\n\n## Alternatives\n\nДві незалежні операції запису залишають ризик часткового оновлення. Окрема БД версій ускладнює узгодження.\n\n## Consequences\n\nЗа помилки СКБД обидві зміни відкочуються. Пара application_id і version_no унікальна. Сервіс КЕП викликається до блокування рядка.\n",
+              "date": "2026-12-18T00:00:00Z",
+              "format": "Markdown",
+              "id": "2",
+              "status": "Accepted",
+              "title": "Збереження стану та версії заявки"
+            },
+            {
+              "content": "# 3. Перевірка КЕП і збереження квитанцій\n\nDate: 2026-12-18\n\n## Status\n\nAccepted\n\n## Context\n\nПоле created_by_id задає автора версії, а signed_at — час завершення. За кількох підписантів цих полів недостатньо, щоб відтворити дії кожного.\n\n## Decision\n\nАдаптер КЕП перевіряє відповідь сервісу. API зберігає квитанцію з ідентифікатором користувача, часом, результатом і хешем пакета під незмінним ключем. Фіналізація можлива після підтвердження з архіву.\n\n## Alternatives\n\nЗберігати лише останнього підписанта або розширити БД окремою таблицею подій. Перший варіант втрачає історію, другий потребує міграції.\n\n## Consequences\n\nКвитанція може існувати після відкочування SQL. Під час повтору API звіряє ключ спроби й хеш. Лише запис у snapshots зі статусом signed засвідчує фіналізацію.\n",
+              "date": "2026-12-18T00:00:00Z",
+              "format": "Markdown",
+              "id": "3",
+              "status": "Accepted",
+              "title": "Перевірка КЕП і збереження квитанцій"
+            },
+            {
+              "content": "# 4. Зовнішні дані й відновлення після збою\n\nDate: 2026-12-18\n\n## Status\n\nAccepted\n\n## Context\n\nЗбій ORCID не повинен знищувати чернетку. Файли понад ліміт мають залишатися у зовнішньому сховищі.\n\n## Decision\n\nАдаптер ORCID використовує запити читання. Редактор додає тільки вибрані дані після успішної відповіді. Адаптер файлів передає матеріали до ES-03 і повертає перевірену адресу.\n\n## Alternatives\n\nЗапитувати ORCID під час кожного збереження або зберігати всі файли в БД. Це посилює залежність від реєстру й порушує CON-03 для великих файлів.\n\n## Consequences\n\nПісля тайм-ауту зберігаються попередні відомості та ручні правки. Для недоступного сховища інтерфейс показує помилку й дозволяє повторити передавання.\n",
+              "date": "2026-12-18T00:00:00Z",
+              "format": "Markdown",
+              "id": "4",
+              "status": "Accepted",
+              "title": "Зовнішні дані й відновлення після збою"
+            }
+          ],
+          "sections": [
+            {
+              "content": "# Архітектура GrantSync\n\nСім ролей готують грантову заявку. Керівник призначає виконавців, менеджер задає умови конкурсу, дослідник заповнює розділ, а фінансовий фахівець перевіряє бюджет. Рецензент оцінює готовність, представник партнера підписує пакет, адміністратор керує правами.\n\n## Межі та дані\n\nВебінтерфейс передає запити до API. За межами системи працюють портал конкурсу, ORCID, сервіс КЕП і хмарне сховище. API перевіряє доступ, керує станом заявки та ізолює зовнішні виклики за допомогою адаптерів. MariaDB зберігає заявки й версії. В архіві залишається підтвердження перевірки підпису.\n\n## Сценарій UC-12\n\nПісля вибору пакета API перевіряє права та готовність заявки. Представник окремо підтверджує підписання. API запитує підпис і перевірку КЕП, записує квитанцію й фіксує нову версію в транзакції. Якщо обов’язкових підписів бракує, фінальну версію не створюють. Повторний запит для вже підписаного пакета повертає його номер.\n\n## Розгортання\n\nБраузер працює на пристрої учасника. У приватній мережі сервер застосунку виконує API. Тільки API має доступ до бази й архіву. Docker у лабораторному середовищі запускає Structurizr для перегляду моделі.\n",
+              "filename": "01-overview.md",
+              "format": "Markdown",
+              "order": 1,
+              "title": ""
+            }
+          ]
+        },
+        "id": "12",
+        "name": "GrantSync",
+        "properties": {
+          "structurizr.dsl.identifier": "gs"
+        },
+        "relationships": [
+          {
+            "description": "Отримує умови",
+            "destinationId": "8",
+            "id": "34",
+            "sourceId": "12",
+            "tags": "Relationship",
+            "technology": "Імпорт"
+          },
+          {
+            "description": "Читає профіль",
+            "destinationId": "9",
+            "id": "35",
+            "sourceId": "12",
+            "tags": "Relationship",
+            "technology": "Запит"
+          },
+          {
+            "description": "Запитує підпис",
+            "destinationId": "10",
+            "id": "36",
+            "sourceId": "12",
+            "tags": "Relationship",
+            "technology": "Запит"
+          },
+          {
+            "description": "Передає файли",
+            "destinationId": "11",
+            "id": "37",
+            "sourceId": "12",
+            "tags": "Relationship",
+            "technology": "Обмін"
+          }
+        ],
+        "tags": "Element,Software System"
+      }
+    ]
   },
-  "name" : "GrantSync",
-  "properties" : {
-    "structurizr.inspection.error" : "0",
-    "structurizr.inspection.info" : "0",
-    "structurizr.inspection.ignore" : "0",
-    "structurizr.inspection.warning" : "0"
+  "name": "GrantSync",
+  "properties": {
+    "structurizr.inspection.error": "0",
+    "structurizr.inspection.info": "0",
+    "structurizr.inspection.ignore": "0",
+    "structurizr.inspection.warning": "0"
   },
-  "views" : {
-    "componentViews" : [ {
-      "containerId" : "16",
-      "description" : "Компоненти API заявок",
-      "dimensions" : {
-        "height" : 3010,
-        "width" : 4140
+  "views": {
+    "componentViews": [
+      {
+        "containerId": "16",
+        "description": "Компоненти API заявок",
+        "dimensions": {
+          "width": 4680,
+          "height": 3260
+        },
+        "elements": [
+          {
+            "id": "8",
+            "x": 4155,
+            "y": 270
+          },
+          {
+            "id": "9",
+            "x": 4155,
+            "y": 1650
+          },
+          {
+            "id": "10",
+            "x": 4155,
+            "y": 2110
+          },
+          {
+            "id": "11",
+            "x": 4155,
+            "y": 730
+          },
+          {
+            "id": "13",
+            "x": 165,
+            "y": 1490
+          },
+          {
+            "id": "14",
+            "x": 3595,
+            "y": 1190
+          },
+          {
+            "id": "15",
+            "x": 3595,
+            "y": 2570
+          },
+          {
+            "id": "17",
+            "x": 995,
+            "y": 1490
+          },
+          {
+            "id": "18",
+            "x": 1855,
+            "y": 680
+          },
+          {
+            "id": "19",
+            "x": 1855,
+            "y": 1660
+          },
+          {
+            "id": "20",
+            "x": 1855,
+            "y": 2340
+          },
+          {
+            "id": "21",
+            "x": 2715,
+            "y": 270
+          },
+          {
+            "id": "22",
+            "x": 2715,
+            "y": 730
+          },
+          {
+            "id": "23",
+            "x": 2715,
+            "y": 1190
+          },
+          {
+            "id": "24",
+            "x": 2715,
+            "y": 1650
+          },
+          {
+            "id": "25",
+            "x": 2715,
+            "y": 2110
+          },
+          {
+            "id": "26",
+            "x": 2715,
+            "y": 2570
+          }
+        ],
+        "externalContainerBoundariesVisible": false,
+        "key": "Components",
+        "name": "Component View: GrantSync - API заявок",
+        "order": 3,
+        "relationships": [
+          {
+            "id": "54"
+          },
+          {
+            "id": "55",
+            "position": 56
+          },
+          {
+            "id": "56"
+          },
+          {
+            "id": "57",
+            "position": 60
+          },
+          {
+            "id": "58"
+          },
+          {
+            "id": "59"
+          },
+          {
+            "id": "60",
+            "position": 39
+          },
+          {
+            "id": "61",
+            "position": 39
+          },
+          {
+            "id": "62",
+            "position": 39
+          },
+          {
+            "id": "63",
+            "position": 34
+          },
+          {
+            "id": "64"
+          },
+          {
+            "id": "65"
+          },
+          {
+            "id": "66",
+            "position": 65
+          },
+          {
+            "id": "67",
+            "position": 65
+          },
+          {
+            "id": "68"
+          },
+          {
+            "id": "69",
+            "position": 65
+          },
+          {
+            "id": "70",
+            "position": 65
+          },
+          {
+            "id": "71"
+          }
+        ]
+      }
+    ],
+    "configuration": {
+      "styles": {
+        "elements": [
+          {
+            "shape": "WebBrowser",
+            "tag": "Browser"
+          },
+          {
+            "background": "#c2def5",
+            "color": "#000000",
+            "tag": "Component"
+          },
+          {
+            "background": "#2167a5",
+            "tag": "Container"
+          },
+          {
+            "shape": "Cylinder",
+            "tag": "Database"
+          },
+          {
+            "background": "#ffffff",
+            "color": "#000000",
+            "tag": "Deployment Node"
+          },
+          {
+            "color": "#ffffff",
+            "fontSize": 30,
+            "height": 266,
+            "metadata": true,
+            "stroke": "#555555",
+            "tag": "Element",
+            "width": 420
+          },
+          {
+            "background": "#626c77",
+            "tag": "External"
+          },
+          {
+            "background": "#08427b",
+            "height": 360,
+            "shape": "Person",
+            "tag": "Person"
+          },
+          {
+            "background": "#2167a5",
+            "tag": "Software System"
+          },
+          {
+            "shape": "Folder",
+            "tag": "Storage"
+          }
+        ],
+        "relationships": [
+          {
+            "color": "#555555",
+            "fontSize": 29,
+            "style": "Solid",
+            "tag": "Relationship",
+            "thickness": 3,
+            "width": 300
+          }
+        ]
       },
-      "elements" : [ {
-        "id" : "8",
-        "x" : 3580,
-        "y" : 130
-      }, {
-        "id" : "9",
-        "x" : 3580,
-        "y" : 1510
-      }, {
-        "id" : "10",
-        "x" : 3580,
-        "y" : 1970
-      }, {
-        "id" : "11",
-        "x" : 3580,
-        "y" : 590
-      }, {
-        "id" : "13",
-        "x" : 80,
-        "y" : 1350
-      }, {
-        "id" : "14",
-        "x" : 3580,
-        "y" : 1050
-      }, {
-        "id" : "15",
-        "x" : 3580,
-        "y" : 2430
-      }, {
-        "id" : "17",
-        "x" : 930,
-        "y" : 1350
-      }, {
-        "id" : "18",
-        "x" : 1790,
-        "y" : 540
-      }, {
-        "id" : "19",
-        "x" : 1790,
-        "y" : 1520
-      }, {
-        "id" : "20",
-        "x" : 1790,
-        "y" : 2260
-      }, {
-        "id" : "21",
-        "x" : 2650,
-        "y" : 130
-      }, {
-        "id" : "22",
-        "x" : 2650,
-        "y" : 590
-      }, {
-        "id" : "23",
-        "x" : 2650,
-        "y" : 1050
-      }, {
-        "id" : "24",
-        "x" : 2650,
-        "y" : 1510
-      }, {
-        "id" : "25",
-        "x" : 2650,
-        "y" : 1970
-      }, {
-        "id" : "26",
-        "x" : 2650,
-        "y" : 2430
-      } ],
-      "externalContainerBoundariesVisible" : false,
-      "key" : "Components",
-      "name" : "Component View: GrantSync - API заявок",
-      "order" : 3,
-      "relationships" : [ {
-        "id" : "54"
-      }, {
-        "id" : "55"
-      }, {
-        "id" : "56"
-      }, {
-        "id" : "57"
-      }, {
-        "id" : "58"
-      }, {
-        "id" : "59"
-      }, {
-        "id" : "60",
-        "position" : 39
-      }, {
-        "id" : "61",
-        "position" : 39
-      }, {
-        "id" : "62"
-      }, {
-        "id" : "63",
-        "position" : 39
-      }, {
-        "id" : "64"
-      }, {
-        "id" : "65"
-      }, {
-        "id" : "66"
-      }, {
-        "id" : "67"
-      }, {
-        "id" : "68"
-      }, {
-        "id" : "69"
-      }, {
-        "id" : "70"
-      }, {
-        "id" : "71"
-      } ]
-    } ],
-    "configuration" : {
-      "styles" : {
-        "elements" : [ {
-          "shape" : "WebBrowser",
-          "tag" : "Browser"
-        }, {
-          "background" : "#c2def5",
-          "color" : "#000000",
-          "tag" : "Component"
-        }, {
-          "background" : "#2167a5",
-          "tag" : "Container"
-        }, {
-          "shape" : "Cylinder",
-          "tag" : "Database"
-        }, {
-          "background" : "#ffffff",
-          "color" : "#000000",
-          "tag" : "Deployment Node"
-        }, {
-          "color" : "#ffffff",
-          "fontSize" : 27,
-          "height" : 240,
-          "metadata" : true,
-          "stroke" : "#555555",
-          "tag" : "Element",
-          "width" : 400
-        }, {
-          "background" : "#626c77",
-          "tag" : "External"
-        }, {
-          "background" : "#08427b",
-          "height" : 360,
-          "shape" : "Person",
-          "tag" : "Person"
-        }, {
-          "background" : "#2167a5",
-          "tag" : "Software System"
-        }, {
-          "shape" : "Folder",
-          "tag" : "Storage"
-        } ],
-        "relationships" : [ {
-          "color" : "#555555",
-          "fontSize" : 25,
-          "style" : "Solid",
-          "tag" : "Relationship",
-          "thickness" : 3,
-          "width" : 285
-        } ]
-      },
-      "terminology" : { }
+      "terminology": {},
+      "properties": {
+        "structurizr.title": "false",
+        "structurizr.metadata": "false",
+        "structurizr.description": "false"
+      }
     },
-    "containerViews" : [ {
-      "description" : "Контейнери GrantSync",
-      "dimensions" : {
-        "height" : 3350,
-        "width" : 3630
-      },
-      "elements" : [ {
-        "id" : "1",
-        "x" : 90,
-        "y" : 100
-      }, {
-        "id" : "2",
-        "x" : 975,
-        "y" : 90
-      }, {
-        "id" : "3",
-        "x" : 1840,
-        "y" : 100
-      }, {
-        "id" : "4",
-        "x" : 80,
-        "y" : 1350
-      }, {
-        "id" : "5",
-        "x" : 90,
-        "y" : 2690
-      }, {
-        "id" : "6",
-        "x" : 975,
-        "y" : 2750
-      }, {
-        "id" : "7",
-        "x" : 1850,
-        "y" : 2690
-      }, {
-        "id" : "8",
-        "x" : 3090,
-        "y" : 280
-      }, {
-        "id" : "9",
-        "x" : 3090,
-        "y" : 1090
-      }, {
-        "id" : "10",
-        "x" : 3090,
-        "y" : 1890
-      }, {
-        "id" : "11",
-        "x" : 3090,
-        "y" : 2670
-      }, {
-        "id" : "13",
-        "x" : 975,
-        "y" : 1410
-      }, {
-        "id" : "14",
-        "x" : 1990,
-        "y" : 785
-      }, {
-        "id" : "15",
-        "x" : 1990,
-        "y" : 2090
-      }, {
-        "id" : "16",
-        "x" : 2050,
-        "y" : 1410
-      } ],
-      "externalSoftwareSystemBoundariesVisible" : false,
-      "key" : "Containers",
-      "name" : "Container View: GrantSync",
-      "order" : 2,
-      "relationships" : [ {
-        "id" : "38",
-        "position" : 27
-      }, {
-        "id" : "39",
-        "position" : 27
-      }, {
-        "id" : "40",
-        "position" : 27
-      }, {
-        "id" : "41",
-        "vertices" : [ {
-          "x" : 700,
-          "y" : 1340
-        } ]
-      }, {
-        "id" : "42",
-        "position" : 27
-      }, {
-        "id" : "43",
-        "position" : 27
-      }, {
-        "id" : "44",
-        "position" : 27
-      }, {
-        "id" : "45",
-        "vertices" : [ {
-          "x" : 700,
-          "y" : 1720
-        } ]
-      }, {
-        "id" : "46",
-        "vertices" : [ {
-          "x" : 1710,
-          "y" : 1330
-        } ]
-      }, {
-        "id" : "47",
-        "vertices" : [ {
-          "x" : 1710,
-          "y" : 1760
-        } ]
-      }, {
-        "id" : "48"
-      }, {
-        "id" : "49"
-      }, {
-        "id" : "50",
-        "position" : 72
-      }, {
-        "id" : "51",
-        "position" : 72
-      }, {
-        "id" : "52",
-        "position" : 72
-      }, {
-        "id" : "53",
-        "position" : 72
-      } ],
-      "softwareSystemId" : "12"
-    } ],
-    "deploymentViews" : [ {
-      "description" : "Розгортання GrantSync у Production",
-      "dimensions" : {
-        "height" : 2900,
-        "width" : 2450
-      },
-      "elements" : [ {
-        "id" : "72",
-        "x" : 0,
-        "y" : 0
-      }, {
-        "id" : "73",
-        "x" : 0,
-        "y" : 0
-      }, {
-        "id" : "74",
-        "x" : 1010,
-        "y" : 190
-      }, {
-        "id" : "75",
-        "x" : 0,
-        "y" : 0
-      }, {
-        "id" : "76",
-        "x" : 0,
-        "y" : 0
-      }, {
-        "id" : "77",
-        "x" : 1010,
-        "y" : 1180
-      }, {
-        "id" : "80",
-        "x" : 0,
-        "y" : 0
-      }, {
-        "id" : "81",
-        "x" : 0,
-        "y" : 0
-      }, {
-        "id" : "82",
-        "x" : 260,
-        "y" : 2090
-      }, {
-        "id" : "84",
-        "x" : 0,
-        "y" : 0
-      }, {
-        "id" : "85",
-        "x" : 1760,
-        "y" : 2090
-      } ],
-      "environment" : "Production",
-      "key" : "ProductionView",
-      "name" : "Deployment View: GrantSync - Production",
-      "order" : 5,
-      "relationships" : [ {
-        "id" : "78",
-        "vertices" : [ {
-          "x" : 1610,
-          "y" : 780
-        } ]
-      }, {
-        "id" : "79",
-        "vertices" : [ {
-          "x" : 810,
-          "y" : 780
-        } ]
-      }, {
-        "id" : "83"
-      }, {
-        "id" : "86"
-      } ],
-      "softwareSystemId" : "12"
-    } ],
-    "dynamicViews" : [ {
-      "description" : "UC-12. Підписати й зафіксувати фінальну версію",
-      "dimensions" : {
-        "height" : 2910,
-        "width" : 3210
-      },
-      "elementId" : "12",
-      "elements" : [ {
-        "id" : "4",
-        "x" : 100,
-        "y" : 420
-      }, {
-        "id" : "10",
-        "x" : 160,
-        "y" : 1790
-      }, {
-        "id" : "13",
-        "x" : 1430,
-        "y" : 480
-      }, {
-        "id" : "14",
-        "x" : 2670,
-        "y" : 1790
-      }, {
-        "id" : "15",
-        "x" : 1430,
-        "y" : 2520
-      }, {
-        "id" : "16",
-        "x" : 1430,
-        "y" : 1790
-      } ],
-      "externalBoundariesVisible" : false,
-      "key" : "UC12",
-      "name" : "Dynamic View: GrantSync",
-      "order" : 4,
-      "relationships" : [ {
-        "description" : "Обирає пакет",
-        "id" : "41",
-        "order" : "1",
-        "response" : false,
-        "vertices" : [ {
-          "x" : 940,
-          "y" : 185
-        } ]
-      }, {
-        "description" : "Запитує допуск",
-        "id" : "46",
-        "order" : "2",
-        "response" : false,
-        "vertices" : [ {
-          "x" : 755,
-          "y" : 1240
-        } ]
-      }, {
-        "description" : "Читає заявку і права",
-        "id" : "48",
-        "order" : "3",
-        "response" : false,
-        "vertices" : [ {
-          "x" : 2240,
-          "y" : 1690
-        } ]
-      }, {
-        "description" : "Надає допуск",
-        "id" : "47",
-        "order" : "4",
-        "response" : false,
-        "vertices" : [ {
-          "x" : 1330,
-          "y" : 1240
-        } ]
-      }, {
-        "description" : "Підтверджує КЕП",
-        "id" : "41",
-        "order" : "5",
-        "response" : false,
-        "vertices" : [ {
-          "x" : 940,
-          "y" : 595
-        } ]
-      }, {
-        "description" : "Передає згоду",
-        "id" : "46",
-        "order" : "6",
-        "response" : false,
-        "vertices" : [ {
-          "x" : 1900,
-          "y" : 1240
-        } ]
-      }, {
-        "description" : "Запитує підпис і перевірку",
-        "id" : "52",
-        "order" : "7",
-        "response" : false
-      }, {
-        "description" : "Зберігає квитанцію",
-        "id" : "49",
-        "order" : "8",
-        "response" : false
-      }, {
-        "description" : "Фіксує версію та етап",
-        "id" : "48",
-        "order" : "9",
-        "response" : false,
-        "vertices" : [ {
-          "x" : 2240,
-          "y" : 2160
-        } ]
-      }, {
-        "description" : "Повертає номер версії",
-        "id" : "47",
-        "order" : "10",
-        "response" : false,
-        "vertices" : [ {
-          "x" : 2470,
-          "y" : 1240
-        } ]
-      }, {
-        "description" : "Показує підписану версію",
-        "id" : "45",
-        "order" : "11",
-        "response" : false,
-        "vertices" : [ {
-          "x" : 940,
-          "y" : 865
-        } ]
-      } ]
-    } ],
-    "systemContextViews" : [ {
-      "description" : "Системний контекст GrantSync",
-      "dimensions" : {
-        "height" : 2920,
-        "width" : 3110
-      },
-      "elements" : [ {
-        "id" : "1",
-        "x" : 80,
-        "y" : 160
-      }, {
-        "id" : "2",
-        "x" : 850,
-        "y" : 80
-      }, {
-        "id" : "3",
-        "x" : 1840,
-        "y" : 80
-      }, {
-        "id" : "4",
-        "x" : 70,
-        "y" : 960
-      }, {
-        "id" : "5",
-        "x" : 70,
-        "y" : 1740
-      }, {
-        "id" : "6",
-        "x" : 100,
-        "y" : 2440
-      }, {
-        "id" : "7",
-        "x" : 1320,
-        "y" : 2460
-      }, {
-        "id" : "8",
-        "x" : 2600,
-        "y" : 150
-      }, {
-        "id" : "9",
-        "x" : 2610,
-        "y" : 940
-      }, {
-        "id" : "10",
-        "x" : 2610,
-        "y" : 1770
-      }, {
-        "id" : "11",
-        "x" : 2600,
-        "y" : 2500
-      }, {
-        "id" : "12",
-        "x" : 1330,
-        "y" : 1320
-      } ],
-      "enterpriseBoundaryVisible" : true,
-      "key" : "Context",
-      "name" : "System Context View: GrantSync",
-      "order" : 1,
-      "relationships" : [ {
-        "id" : "27",
-        "position" : 31
-      }, {
-        "id" : "28",
-        "position" : 31
-      }, {
-        "id" : "29",
-        "position" : 31
-      }, {
-        "id" : "30",
-        "position" : 31
-      }, {
-        "id" : "31",
-        "position" : 31
-      }, {
-        "id" : "32",
-        "position" : 31
-      }, {
-        "id" : "33",
-        "position" : 31
-      }, {
-        "id" : "34",
-        "position" : 68
-      }, {
-        "id" : "35",
-        "position" : 68
-      }, {
-        "id" : "36",
-        "position" : 68
-      }, {
-        "id" : "37",
-        "position" : 68
-      } ],
-      "softwareSystemId" : "12"
-    } ]
+    "containerViews": [
+      {
+        "description": "Контейнери GrantSync",
+        "dimensions": {
+          "width": 3660,
+          "height": 3300
+        },
+        "elements": [
+          {
+            "id": "1",
+            "x": 90,
+            "y": 100
+          },
+          {
+            "id": "2",
+            "x": 1090,
+            "y": 90
+          },
+          {
+            "id": "3",
+            "x": 1840,
+            "y": 100
+          },
+          {
+            "id": "4",
+            "x": 80,
+            "y": 1350
+          },
+          {
+            "id": "5",
+            "x": 90,
+            "y": 2690
+          },
+          {
+            "id": "6",
+            "x": 1160,
+            "y": 2750
+          },
+          {
+            "id": "7",
+            "x": 1850,
+            "y": 2690
+          },
+          {
+            "id": "8",
+            "x": 3090,
+            "y": 280
+          },
+          {
+            "id": "9",
+            "x": 3090,
+            "y": 1090
+          },
+          {
+            "id": "10",
+            "x": 3090,
+            "y": 1890
+          },
+          {
+            "id": "11",
+            "x": 3090,
+            "y": 2670
+          },
+          {
+            "id": "13",
+            "x": 975,
+            "y": 1410
+          },
+          {
+            "id": "14",
+            "x": 1990,
+            "y": 785
+          },
+          {
+            "id": "15",
+            "x": 1990,
+            "y": 2090
+          },
+          {
+            "id": "16",
+            "x": 2050,
+            "y": 1410
+          }
+        ],
+        "externalSoftwareSystemBoundariesVisible": false,
+        "key": "Containers",
+        "name": "Container View: GrantSync",
+        "order": 2,
+        "relationships": [
+          {
+            "id": "38",
+            "position": 39
+          },
+          {
+            "id": "39",
+            "position": 42
+          },
+          {
+            "id": "40",
+            "position": 40
+          },
+          {
+            "id": "41",
+            "vertices": [
+              {
+                "x": 700,
+                "y": 1340
+              }
+            ],
+            "position": 47
+          },
+          {
+            "id": "42",
+            "position": 39
+          },
+          {
+            "id": "43",
+            "position": 43
+          },
+          {
+            "id": "44",
+            "position": 42
+          },
+          {
+            "id": "45",
+            "vertices": [
+              {
+                "x": 700,
+                "y": 1720
+              }
+            ],
+            "position": 53
+          },
+          {
+            "id": "46",
+            "vertices": [
+              {
+                "x": 1710,
+                "y": 1330
+              }
+            ]
+          },
+          {
+            "id": "47",
+            "vertices": [
+              {
+                "x": 1710,
+                "y": 1760
+              }
+            ]
+          },
+          {
+            "id": "48",
+            "position": 50
+          },
+          {
+            "id": "49",
+            "position": 50
+          },
+          {
+            "id": "50",
+            "position": 72
+          },
+          {
+            "id": "51",
+            "position": 72
+          },
+          {
+            "id": "52",
+            "position": 70
+          },
+          {
+            "id": "53",
+            "position": 69
+          }
+        ],
+        "softwareSystemId": "12"
+      }
+    ],
+    "deploymentViews": [
+      {
+        "description": "Розгортання GrantSync у Production",
+        "dimensions": {
+          "width": 2530,
+          "height": 2930
+        },
+        "elements": [
+          {
+            "id": "72",
+            "x": 0,
+            "y": 0
+          },
+          {
+            "id": "73",
+            "x": 0,
+            "y": 0
+          },
+          {
+            "id": "74",
+            "x": 1010,
+            "y": 190
+          },
+          {
+            "id": "75",
+            "x": 0,
+            "y": 0
+          },
+          {
+            "id": "76",
+            "x": 0,
+            "y": 0
+          },
+          {
+            "id": "77",
+            "x": 1010,
+            "y": 1190
+          },
+          {
+            "id": "80",
+            "x": 0,
+            "y": 0
+          },
+          {
+            "id": "81",
+            "x": 0,
+            "y": 0
+          },
+          {
+            "id": "82",
+            "x": 280,
+            "y": 2070
+          },
+          {
+            "id": "84",
+            "x": 0,
+            "y": 0
+          },
+          {
+            "id": "85",
+            "x": 1760,
+            "y": 2070
+          }
+        ],
+        "environment": "Production",
+        "key": "ProductionView",
+        "name": "Deployment View: GrantSync - Production",
+        "order": 5,
+        "relationships": [
+          {
+            "id": "78",
+            "vertices": [
+              {
+                "x": 1700,
+                "y": 827
+              }
+            ],
+            "position": 46
+          },
+          {
+            "id": "79",
+            "vertices": [
+              {
+                "x": 1120,
+                "y": 840
+              }
+            ],
+            "position": 57
+          },
+          {
+            "id": "83",
+            "vertices": [
+              {
+                "x": 1170,
+                "y": 1730
+              },
+              {
+                "x": 490,
+                "y": 1830
+              }
+            ],
+            "position": 51
+          },
+          {
+            "id": "86",
+            "vertices": [
+              {
+                "x": 1920,
+                "y": 1780
+              }
+            ],
+            "position": 54
+          }
+        ],
+        "softwareSystemId": "12"
+      }
+    ],
+    "dynamicViews": [
+      {
+        "description": "UC-12. Підписати й зафіксувати фінальну версію",
+        "dimensions": {
+          "width": 3220,
+          "height": 2960
+        },
+        "elementId": "12",
+        "elements": [
+          {
+            "id": "4",
+            "x": 90,
+            "y": 395
+          },
+          {
+            "id": "10",
+            "x": 90,
+            "y": 1770
+          },
+          {
+            "id": "13",
+            "x": 1120,
+            "y": 450
+          },
+          {
+            "id": "14",
+            "x": 2650,
+            "y": 1770
+          },
+          {
+            "id": "15",
+            "x": 1120,
+            "y": 2510
+          },
+          {
+            "id": "16",
+            "x": 1120,
+            "y": 1770
+          }
+        ],
+        "externalBoundariesVisible": false,
+        "key": "UC12",
+        "name": "Dynamic View: GrantSync",
+        "order": 4,
+        "relationships": [
+          {
+            "description": "Обирає пакет",
+            "id": "41",
+            "order": "1",
+            "response": false,
+            "vertices": [
+              {
+                "x": 805,
+                "y": 170
+              }
+            ]
+          },
+          {
+            "description": "Запитує допуск",
+            "id": "46",
+            "order": "2",
+            "response": false,
+            "vertices": [
+              {
+                "x": 1210,
+                "y": 1230
+              }
+            ],
+            "position": 50
+          },
+          {
+            "description": "Читає заявку і права",
+            "id": "48",
+            "order": "3",
+            "response": false,
+            "vertices": [
+              {
+                "x": 2210,
+                "y": 1735
+              }
+            ]
+          },
+          {
+            "description": "Надає допуск",
+            "id": "47",
+            "order": "4",
+            "response": false,
+            "vertices": [
+              {
+                "x": 1630,
+                "y": 1230
+              }
+            ],
+            "position": 50
+          },
+          {
+            "description": "Підтверджує КЕП",
+            "id": "41",
+            "order": "5",
+            "response": false,
+            "vertices": [
+              {
+                "x": 805,
+                "y": 578
+              }
+            ]
+          },
+          {
+            "description": "Передає згоду",
+            "id": "46",
+            "order": "6",
+            "response": false,
+            "vertices": [
+              {
+                "x": 2070,
+                "y": 1230
+              }
+            ],
+            "position": 50
+          },
+          {
+            "description": "Запитує підпис і перевірку",
+            "id": "52",
+            "order": "7",
+            "response": false
+          },
+          {
+            "description": "Зберігає квитанцію",
+            "id": "49",
+            "order": "8",
+            "response": false
+          },
+          {
+            "description": "Фіксує версію та етап",
+            "id": "48",
+            "order": "9",
+            "response": false,
+            "vertices": [
+              {
+                "x": 2210,
+                "y": 2160
+              }
+            ]
+          },
+          {
+            "description": "Повертає номер версії",
+            "id": "47",
+            "order": "10",
+            "response": false,
+            "vertices": [
+              {
+                "x": 2580,
+                "y": 1230
+              }
+            ],
+            "position": 50
+          },
+          {
+            "description": "Показує підписану версію",
+            "id": "45",
+            "order": "11",
+            "response": false,
+            "vertices": [
+              {
+                "x": 805,
+                "y": 820
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "systemContextViews": [
+      {
+        "description": "Системний контекст GrantSync",
+        "dimensions": {
+          "width": 3120,
+          "height": 2950
+        },
+        "elements": [
+          {
+            "id": "1",
+            "x": 80,
+            "y": 160
+          },
+          {
+            "id": "2",
+            "x": 850,
+            "y": 80
+          },
+          {
+            "id": "3",
+            "x": 1840,
+            "y": 80
+          },
+          {
+            "id": "4",
+            "x": 70,
+            "y": 960
+          },
+          {
+            "id": "5",
+            "x": 70,
+            "y": 1740
+          },
+          {
+            "id": "6",
+            "x": 100,
+            "y": 2390
+          },
+          {
+            "id": "7",
+            "x": 1320,
+            "y": 2400
+          },
+          {
+            "id": "8",
+            "x": 2600,
+            "y": 150
+          },
+          {
+            "id": "9",
+            "x": 2610,
+            "y": 940
+          },
+          {
+            "id": "10",
+            "x": 2610,
+            "y": 1770
+          },
+          {
+            "id": "11",
+            "x": 2600,
+            "y": 2460
+          },
+          {
+            "id": "12",
+            "x": 1330,
+            "y": 1320
+          }
+        ],
+        "enterpriseBoundaryVisible": true,
+        "key": "Context",
+        "name": "System Context View: GrantSync",
+        "order": 1,
+        "relationships": [
+          {
+            "id": "27",
+            "position": 31
+          },
+          {
+            "id": "28",
+            "position": 31
+          },
+          {
+            "id": "29",
+            "position": 31
+          },
+          {
+            "id": "30",
+            "position": 31
+          },
+          {
+            "id": "31",
+            "position": 31
+          },
+          {
+            "id": "32",
+            "position": 31
+          },
+          {
+            "id": "33",
+            "position": 31
+          },
+          {
+            "id": "34",
+            "position": 68
+          },
+          {
+            "id": "35",
+            "position": 68
+          },
+          {
+            "id": "36",
+            "position": 68
+          },
+          {
+            "id": "37",
+            "position": 68
+          }
+        ],
+        "softwareSystemId": "12"
+      }
+    ]
   }
 }

@@ -46,7 +46,7 @@ workspace "GrantSync" "Підготовка та перевірка готовн
     admin -> gs "Призначає ролі" "Панель керування"
     gs -> portal "Отримує умови" "Імпорт"
     gs -> orcid "Читає профіль" "Запит"
-    gs -> kep "Запитує підпис" "Підписання"
+    gs -> kep "Запитує підпис" "Запит"
     gs -> cloud "Передає файли" "Обмін"
     lead -> web "Розподіляє розділи" "HTTPS"
     manager -> web "Задає вимоги" "HTTPS"
@@ -129,14 +129,19 @@ workspace "GrantSync" "Підготовка та перевірка готовн
     deployment gs prod "ProductionView" "Розгортання GrantSync у Production" {
       include *
     }
+    properties {
+      "structurizr.metadata" "false"
+      "structurizr.description" "false"
+      "structurizr.title" "false"
+    }
     styles {
       element "Element" {
         color #ffffff
         stroke #555555
         metadata true
-        width 400
-        height 240
-        fontSize 27
+        width 420
+        height 266
+        fontSize 30
       }
       element "Person" {
         shape Person
@@ -171,8 +176,8 @@ workspace "GrantSync" "Підготовка та перевірка готовн
       }
       relationship "Relationship" {
         style solid
-        fontSize 25
-        width 285
+        fontSize 29
+        width 300
         thickness 3
         color #555555
       }

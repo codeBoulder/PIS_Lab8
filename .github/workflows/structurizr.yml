@@ -15,6 +15,8 @@ jobs:
   structurizr:
     runs-on: ubuntu-latest
     timeout-minutes: 8
+    env:
+      GRANTSYNC_PORT: '8080'
     steps:
       - uses: actions/checkout@v6
         with:
@@ -48,9 +50,10 @@ jobs:
         run: |
           set -eu
           mkdir -p exports
+          cp "$WORKSPACE_DIR/workspace.json" exports/workspace.json
           for fmt in svg png; do
             docker run --rm --network host -v "$PWD/exports:/usr/local/structurizr" \
-              structurizr/structurizr:2026.10.26-playwright export \
+              structurizr/structurizr:2026.10.26-playwright@sha256:77dc0c529d9bdf46a19da044d6a4f430369b8d85bf9142c1cfc3ed536de262c1 export \
               -url http://localhost:8080/workspace/1/diagrams \
               -format "$fmt" -mode light -output /usr/local/structurizr
             find exports -name "*.$fmt" -print
