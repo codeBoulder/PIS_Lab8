@@ -13,6 +13,8 @@ workspace "GrantSync" "Підготовка та перевірка готовн
     kep = softwareSystem "Сервіс КЕП" "Накладає й перевіряє підпис" "External"
     cloud = softwareSystem "Хмарне сховище" "Зберігає файли партнерів" "External"
     gs = softwareSystem "GrantSync" "Координує підготовку грантових заявок" {
+      !docs docs
+      !adrs adr
       web = container "Вебінтерфейс" "Форми учасників" "TypeScript, React" "Browser"
       db = container "База заявок" "Вісім таблиць заявки" "MariaDB, InnoDB" "Database"
       vault = container "Архів квитанцій" "Докази перевірки КЕП" "S3 Object Lock" "Storage"
@@ -35,17 +37,17 @@ workspace "GrantSync" "Підготовка та перевірка готовн
         }
       }
     }
-    lead -> gs "Розподіляє розділи"
-    manager -> gs "Задає вимоги"
-    author -> gs "Редагує розділ"
-    partner -> gs "Підписує пакет"
-    fin -> gs "Уточнює суми"
-    rev -> gs "Подає висновок"
-    admin -> gs "Призначає ролі"
-    gs -> portal "Отримує умови"
-    gs -> orcid "Читає профіль"
-    gs -> kep "Запитує підпис"
-    gs -> cloud "Передає файли"
+    lead -> gs "Розподіляє розділи" "Кабінет"
+    manager -> gs "Задає вимоги" "Кабінет"
+    author -> gs "Редагує розділ" "Редактор"
+    partner -> gs "Підписує пакет" "Кабінет"
+    fin -> gs "Уточнює суми" "Форма бюджету"
+    rev -> gs "Подає висновок" "Кабінет"
+    admin -> gs "Призначає ролі" "Панель керування"
+    gs -> portal "Отримує умови" "Імпорт"
+    gs -> orcid "Читає профіль" "Запит"
+    gs -> kep "Запитує підпис" "Підписання"
+    gs -> cloud "Передає файли" "Обмін"
     lead -> web "Розподіляє розділи" "HTTPS"
     manager -> web "Задає вимоги" "HTTPS"
     author -> web "Редагує розділ" "HTTPS"
@@ -63,17 +65,17 @@ workspace "GrantSync" "Підготовка та перевірка готовн
     api -> kep "Підписує пакет" "HTTPS"
     api -> cloud "Передає файли" "HTTPS"
     web -> gate "Подає запит" "HTTPS"
-    gate -> manage "Передає дію"
-    gate -> edit "Подає зміни"
-    gate -> sign "Передає згоду"
-    manage -> calls "Запитує умови"
-    manage -> files "Надає файл"
-    manage -> repo "Оновлює стан"
-    edit -> repo "Зберігає текст"
-    edit -> profile "Імпортує дані"
-    sign -> repo "Фіксує версію"
-    sign -> cert "Запитує КЕП"
-    sign -> audit "Архівує доказ"
+    gate -> manage "Передає дію" "Java"
+    gate -> edit "Подає зміни" "Java"
+    gate -> sign "Передає згоду" "Java"
+    manage -> calls "Запитує умови" "Java"
+    manage -> files "Надає файл" "Java"
+    manage -> repo "Оновлює стан" "Java"
+    edit -> repo "Зберігає текст" "Java"
+    edit -> profile "Імпортує дані" "Java"
+    sign -> repo "Фіксує версію" "Java"
+    sign -> cert "Запитує КЕП" "Java"
+    sign -> audit "Архівує доказ" "Java"
     calls -> portal "Читає умови" "HTTPS"
     files -> cloud "Передає файл" "HTTPS"
     repo -> db "Записує дані" "SQL / TLS"
@@ -104,15 +106,12 @@ workspace "GrantSync" "Підготовка та перевірка готовн
   views {
     systemContext gs "Context" "Системний контекст GrantSync" {
       include *
-      autoLayout lr
     }
     container gs "Containers" "Контейнери GrantSync" {
       include *
-      autoLayout lr
     }
     component api "Components" "Компоненти API заявок" {
       include *
-      autoLayout lr
     }
     dynamic gs "UC12" "UC-12. Підписати й зафіксувати фінальну версію" {
       1: partner -> web "Обирає пакет"
@@ -126,20 +125,22 @@ workspace "GrantSync" "Підготовка та перевірка готовн
       9: api -> db "Фіксує версію та етап"
       10: api -> web "Повертає номер версії"
       11: web -> partner "Показує підписану версію"
-      autoLayout lr
     }
     deployment gs prod "ProductionView" "Розгортання GrantSync у Production" {
       include *
-      autoLayout tb
     }
     styles {
       element "Element" {
         color #ffffff
         stroke #555555
         metadata true
+        width 400
+        height 240
+        fontSize 27
       }
       element "Person" {
         shape Person
+        height 360
         background #08427b
       }
       element "Software System" {
@@ -170,8 +171,14 @@ workspace "GrantSync" "Підготовка та перевірка готовн
       }
       relationship "Relationship" {
         style solid
+        fontSize 25
+        width 285
+        thickness 3
         color #555555
       }
     }
+  }
+  configuration {
+    scope softwaresystem
   }
 }

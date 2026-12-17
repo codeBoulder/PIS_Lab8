@@ -3,6 +3,9 @@ on:
   push:
     paths:
       - 'workspace.dsl'
+      - 'workspace.json'
+      - 'docs/**'
+      - 'adr/**'
       - 'compose.yaml'
       - '.github/workflows/structurizr.yml'
   workflow_dispatch:
@@ -19,7 +22,7 @@ jobs:
       - name: Prepare the writable workspace for Structurizr
         run: |
           mkdir -p "$RUNNER_TEMP/grantsync"
-          cp workspace.dsl "$RUNNER_TEMP/grantsync/"
+          cp -r workspace.dsl workspace.json docs adr "$RUNNER_TEMP/grantsync/"
           echo "WORKSPACE_DIR=$RUNNER_TEMP/grantsync" >> "$GITHUB_ENV"
           echo "LOCAL_UID=$(id -u)" >> "$GITHUB_ENV"
           echo "LOCAL_GID=$(id -g)" >> "$GITHUB_ENV"
@@ -41,6 +44,24 @@ jobs:
           grep -i -m 2 -E '<title>|GrantSync' /tmp/dashboard.html | cut -c1-180
           grep -qi 'GrantSync' /tmp/dashboard.html
           echo 'Structurizr local returned the GrantSync workspace'
+      - name: Export five views directly from Structurizr
+        run: |
+          set -eu
+          mkdir -p exports
+          for fmt in svg png; do
+            docker run --rm --network host -v "$PWD/exports:/usr/local/structurizr" \
+              structurizr/structurizr:2026.10.26-playwright export \
+              -url http://localhost:8080/workspace/1/diagrams \
+              -format "$fmt" -mode light -output /usr/local/structurizr
+            find exports -name "*.$fmt" -print
+            test "$(find exports -name "*.$fmt" | wc -l)" -ge 5
+          done
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: GrantSync-Structurizr
+          path: exports/
+          if-no-files-found: warn
       - name: Stop the container
         if: always()
         run: |

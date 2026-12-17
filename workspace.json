@@ -1,19 +1,21 @@
 {
-  "configuration" : { },
+  "configuration" : {
+    "scope" : "SoftwareSystem"
+  },
   "description" : "Підготовка та перевірка готовності грантових заявок",
   "documentation" : { },
-  "id" : 0,
+  "id" : 1,
+  "lastModifiedDate" : "2026-12-17T22:52:53Z",
   "model" : {
     "deploymentNodes" : [ {
       "children" : [ {
         "containerInstances" : [ {
           "containerId" : "13",
-          "deploymentGroups" : [ "Default" ],
           "environment" : "Production",
           "id" : "74",
           "instanceId" : 1,
           "properties" : {
-            "structurizr.dsl.identifier" : "4d3ff227-e5e5-4619-a6d7-3271f64750cb"
+            "structurizr.dsl.identifier" : "c2fdac39-1455-44b9-ace8-82cf6f135e75"
           },
           "relationships" : [ {
             "description" : "Передає запити",
@@ -31,7 +33,7 @@
         "instances" : "1",
         "name" : "Браузер",
         "properties" : {
-          "structurizr.dsl.identifier" : "672852c0-352e-4bd4-85b2-9b5af061fa26"
+          "structurizr.dsl.identifier" : "eb9d9425-1675-4481-ad6e-6487ac203b96"
         },
         "tags" : "Element,Deployment Node",
         "technology" : "Chrome, Firefox"
@@ -42,7 +44,7 @@
       "instances" : "1",
       "name" : "Пристрій учасника",
       "properties" : {
-        "structurizr.dsl.identifier" : "5da40aea-5a99-4689-a509-28943f8594bf"
+        "structurizr.dsl.identifier" : "bdb6f4f0-2b0e-4fe8-b23c-0ad4e97efaaa"
       },
       "tags" : "Element,Deployment Node",
       "technology" : "ПК або смартфон"
@@ -50,12 +52,11 @@
       "children" : [ {
         "containerInstances" : [ {
           "containerId" : "16",
-          "deploymentGroups" : [ "Default" ],
           "environment" : "Production",
           "id" : "77",
           "instanceId" : 1,
           "properties" : {
-            "structurizr.dsl.identifier" : "59f1b77b-4620-4495-b69b-b4aae7b7fc96"
+            "structurizr.dsl.identifier" : "dd30c042-2661-445f-b1fc-78f20d4daa1d"
           },
           "relationships" : [ {
             "description" : "Повертає стан",
@@ -87,7 +88,7 @@
         "instances" : "1",
         "name" : "Сервер застосунку",
         "properties" : {
-          "structurizr.dsl.identifier" : "9d87e973-cc5e-4d8a-8954-ce378e919bab"
+          "structurizr.dsl.identifier" : "ed77b34f-ce8d-4c13-8296-44909462fbe7"
         },
         "tags" : "Element,Deployment Node",
         "technology" : "Linux, JVM"
@@ -95,12 +96,11 @@
         "children" : [ {
           "containerInstances" : [ {
             "containerId" : "14",
-            "deploymentGroups" : [ "Default" ],
             "environment" : "Production",
             "id" : "82",
             "instanceId" : 1,
             "properties" : {
-              "structurizr.dsl.identifier" : "e5f5faa6-b573-45f8-b87e-7d3978af9a24"
+              "structurizr.dsl.identifier" : "2acc363d-aef5-4ad7-854c-f2b7d6bad45a"
             },
             "tags" : "Container Instance"
           } ],
@@ -110,19 +110,18 @@
           "instances" : "1",
           "name" : "Сервер БД",
           "properties" : {
-            "structurizr.dsl.identifier" : "62604dcc-37bf-4e56-8d19-385609a33ae3"
+            "structurizr.dsl.identifier" : "5c3ba356-03f8-487a-a9bd-d32ae0a33f72"
           },
           "tags" : "Element,Deployment Node",
           "technology" : "Linux, MariaDB"
         }, {
           "containerInstances" : [ {
             "containerId" : "15",
-            "deploymentGroups" : [ "Default" ],
             "environment" : "Production",
             "id" : "85",
             "instanceId" : 1,
             "properties" : {
-              "structurizr.dsl.identifier" : "07495d25-87a3-461d-95e2-76141a7a568a"
+              "structurizr.dsl.identifier" : "2175f067-8a93-43ca-a019-b7e6e7b6240e"
             },
             "tags" : "Container Instance"
           } ],
@@ -132,7 +131,7 @@
           "instances" : "1",
           "name" : "Вузол архіву",
           "properties" : {
-            "structurizr.dsl.identifier" : "9dcf6999-fa3b-42a8-9a48-ed6e45fcc119"
+            "structurizr.dsl.identifier" : "c18a21bc-fac4-419b-866e-4d7be068ed18"
           },
           "tags" : "Element,Deployment Node",
           "technology" : "MinIO, Object Lock"
@@ -143,7 +142,7 @@
         "instances" : "1",
         "name" : "Сегмент даних",
         "properties" : {
-          "structurizr.dsl.identifier" : "667a0acf-0d84-40d5-9958-9de7c897b853"
+          "structurizr.dsl.identifier" : "c9e32338-f78a-47a0-96cd-d59a05dc6dc0"
         },
         "tags" : "Element,Deployment Node",
         "technology" : "VLAN"
@@ -154,7 +153,7 @@
       "instances" : "1",
       "name" : "Приватна мережа",
       "properties" : {
-        "structurizr.dsl.identifier" : "5b92f597-14d0-4967-abdb-2a03d84bcddb"
+        "structurizr.dsl.identifier" : "2ded0b77-a049-4d00-aba3-67d22fb964fa"
       },
       "tags" : "Element,Deployment Node",
       "technology" : "TCP/IP"
@@ -171,7 +170,8 @@
         "destinationId" : "12",
         "id" : "27",
         "sourceId" : "1",
-        "tags" : "Relationship"
+        "tags" : "Relationship",
+        "technology" : "Кабінет"
       }, {
         "description" : "Розподіляє розділи",
         "destinationId" : "13",
@@ -193,7 +193,8 @@
         "destinationId" : "12",
         "id" : "28",
         "sourceId" : "2",
-        "tags" : "Relationship"
+        "tags" : "Relationship",
+        "technology" : "Кабінет"
       }, {
         "description" : "Задає вимоги",
         "destinationId" : "13",
@@ -215,7 +216,8 @@
         "destinationId" : "12",
         "id" : "29",
         "sourceId" : "3",
-        "tags" : "Relationship"
+        "tags" : "Relationship",
+        "technology" : "Редактор"
       }, {
         "description" : "Редагує розділ",
         "destinationId" : "13",
@@ -237,7 +239,8 @@
         "destinationId" : "12",
         "id" : "30",
         "sourceId" : "4",
-        "tags" : "Relationship"
+        "tags" : "Relationship",
+        "technology" : "Кабінет"
       }, {
         "description" : "Підписує пакет",
         "destinationId" : "13",
@@ -259,7 +262,8 @@
         "destinationId" : "12",
         "id" : "31",
         "sourceId" : "5",
-        "tags" : "Relationship"
+        "tags" : "Relationship",
+        "technology" : "Форма бюджету"
       }, {
         "description" : "Уточнює суми",
         "destinationId" : "13",
@@ -281,7 +285,8 @@
         "destinationId" : "12",
         "id" : "32",
         "sourceId" : "6",
-        "tags" : "Relationship"
+        "tags" : "Relationship",
+        "technology" : "Кабінет"
       }, {
         "description" : "Подає висновок",
         "destinationId" : "13",
@@ -303,7 +308,8 @@
         "destinationId" : "12",
         "id" : "33",
         "sourceId" : "7",
-        "tags" : "Relationship"
+        "tags" : "Relationship",
+        "technology" : "Панель керування"
       }, {
         "description" : "Призначає ролі",
         "destinationId" : "13",
@@ -418,19 +424,22 @@
             "destinationId" : "18",
             "id" : "55",
             "sourceId" : "17",
-            "tags" : "Relationship"
+            "tags" : "Relationship",
+            "technology" : "Java"
           }, {
             "description" : "Подає зміни",
             "destinationId" : "19",
             "id" : "56",
             "sourceId" : "17",
-            "tags" : "Relationship"
+            "tags" : "Relationship",
+            "technology" : "Java"
           }, {
             "description" : "Передає згоду",
             "destinationId" : "20",
             "id" : "57",
             "sourceId" : "17",
-            "tags" : "Relationship"
+            "tags" : "Relationship",
+            "technology" : "Java"
           } ],
           "tags" : "Element,Component",
           "technology" : "Spring MVC"
@@ -448,19 +457,22 @@
             "destinationId" : "21",
             "id" : "58",
             "sourceId" : "18",
-            "tags" : "Relationship"
+            "tags" : "Relationship",
+            "technology" : "Java"
           }, {
             "description" : "Надає файл",
             "destinationId" : "22",
             "id" : "59",
             "sourceId" : "18",
-            "tags" : "Relationship"
+            "tags" : "Relationship",
+            "technology" : "Java"
           }, {
             "description" : "Оновлює стан",
             "destinationId" : "23",
             "id" : "60",
             "sourceId" : "18",
-            "tags" : "Relationship"
+            "tags" : "Relationship",
+            "technology" : "Java"
           } ],
           "tags" : "Element,Component",
           "technology" : "Java"
@@ -478,13 +490,15 @@
             "destinationId" : "23",
             "id" : "61",
             "sourceId" : "19",
-            "tags" : "Relationship"
+            "tags" : "Relationship",
+            "technology" : "Java"
           }, {
             "description" : "Імпортує дані",
             "destinationId" : "24",
             "id" : "62",
             "sourceId" : "19",
-            "tags" : "Relationship"
+            "tags" : "Relationship",
+            "technology" : "Java"
           } ],
           "tags" : "Element,Component",
           "technology" : "Java"
@@ -502,19 +516,22 @@
             "destinationId" : "23",
             "id" : "63",
             "sourceId" : "20",
-            "tags" : "Relationship"
+            "tags" : "Relationship",
+            "technology" : "Java"
           }, {
             "description" : "Запитує КЕП",
             "destinationId" : "25",
             "id" : "64",
             "sourceId" : "20",
-            "tags" : "Relationship"
+            "tags" : "Relationship",
+            "technology" : "Java"
           }, {
             "description" : "Архівує доказ",
             "destinationId" : "26",
             "id" : "65",
             "sourceId" : "20",
-            "tags" : "Relationship"
+            "tags" : "Relationship",
+            "technology" : "Java"
           } ],
           "tags" : "Element,Component",
           "technology" : "Java"
@@ -694,7 +711,44 @@
         "technology" : "Java, Spring Boot"
       } ],
       "description" : "Координує підготовку грантових заявок",
-      "documentation" : { },
+      "documentation" : {
+        "decisions" : [ {
+          "content" : "# 1. Архітектурний стиль системи та API\n\nDate: 2026-12-18\n\n## Status\n\nAccepted\n\n## Context\n\nУ бюджеті змінюється сума, а пов’язаний розділ потребує повторної перевірки. Під час підписання етап заявки й фінальна версія мають змінюватися разом.\n\n## Decision\n\nКлієнт-серверна система з одним модульним монолітом API. Усередині виділено представлення, застосунок і домен, інфраструктуру. Браузер очікує відповіді API, а інтеграції ізольовано в адаптерах.\n\n## Alternatives\n\nОкремі сервіси бюджету, розділів і підпису потребували б узгодження розподілених змін. Один модуль без меж змішав би правила з кодом інтеграцій.\n\n## Consequences\n\nЛокальна транзакція спрощує перевірку узгодженості. Для зміни одного модуля доводиться розгортати весь API. Вплив на QR-01 оцінює навантажувальний тест.\n",
+          "date" : "2026-12-18T00:00:00Z",
+          "format" : "Markdown",
+          "id" : "1",
+          "status" : "Accepted",
+          "title" : "Архітектурний стиль системи та API"
+        }, {
+          "content" : "# 2. Збереження стану та версії заявки\n\nDate: 2026-12-18\n\n## Status\n\nAccepted\n\n## Context\n\nУ ЛР № 4 таблиці snapshots і applications пов’язані зовнішнім ключем. Повторний запит після втрати відповіді може спричинити дублювання.\n\n## Decision\n\nСховищеЗаявок блокує рядок заявки, повторно перевіряє етап і хеш, створює версію та змінює етап в одній транзакції InnoDB. Повтор для вже підписаного пакета повертає його номер.\n\n## Alternatives\n\nДві незалежні операції запису залишають ризик часткового оновлення. Окрема БД версій ускладнює узгодження.\n\n## Consequences\n\nЗа помилки СКБД обидві зміни відкочуються. Пара application_id і version_no унікальна. Сервіс КЕП викликається до блокування рядка.\n",
+          "date" : "2026-12-18T00:00:00Z",
+          "format" : "Markdown",
+          "id" : "2",
+          "status" : "Accepted",
+          "title" : "Збереження стану та версії заявки"
+        }, {
+          "content" : "# 3. Перевірка КЕП і збереження квитанцій\n\nDate: 2026-12-18\n\n## Status\n\nAccepted\n\n## Context\n\nПоле created_by_id задає автора версії, а signed_at — час завершення. За кількох підписантів цих полів недостатньо, щоб відтворити дії кожного.\n\n## Decision\n\nАдаптер КЕП перевіряє відповідь сервісу. API зберігає квитанцію з ідентифікатором користувача, часом, результатом і хешем пакета під незмінним ключем. Фіналізація можлива після підтвердження з архіву.\n\n## Alternatives\n\nЗберігати лише останнього підписанта або розширити БД окремою таблицею подій. Перший варіант втрачає історію, другий потребує міграції.\n\n## Consequences\n\nКвитанція може існувати після відкочування SQL. Під час повтору API звіряє ключ спроби й хеш. Лише запис у snapshots зі статусом signed засвідчує фіналізацію.\n",
+          "date" : "2026-12-18T00:00:00Z",
+          "format" : "Markdown",
+          "id" : "3",
+          "status" : "Accepted",
+          "title" : "Перевірка КЕП і збереження квитанцій"
+        }, {
+          "content" : "# 4. Зовнішні дані й відновлення після збою\n\nDate: 2026-12-18\n\n## Status\n\nAccepted\n\n## Context\n\nЗбій ORCID не повинен знищувати чернетку. Файли понад ліміт мають залишатися у зовнішньому сховищі.\n\n## Decision\n\nАдаптер ORCID використовує запити читання. Редактор додає тільки вибрані дані після успішної відповіді. Адаптер файлів передає матеріали до ES-03 і повертає перевірену адресу.\n\n## Alternatives\n\nЗапитувати ORCID під час кожного збереження або зберігати всі файли в БД. Це посилює залежність від реєстру й порушує CON-03 для великих файлів.\n\n## Consequences\n\nПісля тайм-ауту зберігаються попередні відомості та ручні правки. Для недоступного сховища інтерфейс показує помилку й дозволяє повторити передавання.\n",
+          "date" : "2026-12-18T00:00:00Z",
+          "format" : "Markdown",
+          "id" : "4",
+          "status" : "Accepted",
+          "title" : "Зовнішні дані й відновлення після збою"
+        } ],
+        "sections" : [ {
+          "content" : "# Архітектура GrantSync\n\nСім ролей готують грантову заявку. Керівник призначає виконавців, менеджер задає умови конкурсу, дослідник заповнює розділ, а фінансовий фахівець перевіряє бюджет. Рецензент оцінює готовність, представник партнера підписує пакет, адміністратор керує правами.\n\n## Межі та дані\n\nВебінтерфейс передає запити до API. За межами системи працюють портал конкурсу, ORCID, сервіс КЕП і хмарне сховище. API перевіряє доступ, керує станом заявки та ізолює зовнішні виклики за допомогою адаптерів. MariaDB зберігає заявки й версії. В архіві залишається підтвердження перевірки підпису.\n\n## Сценарій UC-12\n\nПісля вибору пакета API перевіряє права та готовність заявки. Представник окремо підтверджує підписання. API запитує підпис і перевірку КЕП, записує квитанцію й фіксує нову версію в транзакції. Якщо обов’язкових підписів бракує, фінальну версію не створюють. Повторний запит для вже підписаного пакета повертає його номер.\n\n## Розгортання\n\nБраузер працює на пристрої учасника. У приватній мережі сервер застосунку виконує API. Тільки API має доступ до бази й архіву. Docker у лабораторному середовищі запускає Structurizr для перегляду моделі.\n",
+          "filename" : "01-overview.md",
+          "format" : "Markdown",
+          "order" : 1,
+          "title" : ""
+        } ]
+      },
       "id" : "12",
       "name" : "GrantSync",
       "properties" : {
@@ -705,118 +759,116 @@
         "destinationId" : "8",
         "id" : "34",
         "sourceId" : "12",
-        "tags" : "Relationship"
+        "tags" : "Relationship",
+        "technology" : "Імпорт"
       }, {
         "description" : "Читає профіль",
         "destinationId" : "9",
         "id" : "35",
         "sourceId" : "12",
-        "tags" : "Relationship"
+        "tags" : "Relationship",
+        "technology" : "Запит"
       }, {
         "description" : "Запитує підпис",
         "destinationId" : "10",
         "id" : "36",
         "sourceId" : "12",
-        "tags" : "Relationship"
+        "tags" : "Relationship",
+        "technology" : "Підписання"
       }, {
         "description" : "Передає файли",
         "destinationId" : "11",
         "id" : "37",
         "sourceId" : "12",
-        "tags" : "Relationship"
+        "tags" : "Relationship",
+        "technology" : "Обмін"
       } ],
       "tags" : "Element,Software System"
     } ]
   },
   "name" : "GrantSync",
   "properties" : {
-    "structurizr.inspection.error" : "25",
-    "structurizr.dsl" : "d29ya3NwYWNlICJHcmFudFN5bmMiICLQn9GW0LTQs9C+0YLQvtCy0LrQsCDRgtCwINC/0LXRgNC10LLRltGA0LrQsCDQs9C+0YLQvtCy0L3QvtGB0YLRliDQs9GA0LDQvdGC0L7QstC40YUg0LfQsNGP0LLQvtC6IiB7DQogICFpbXBsaWVkUmVsYXRpb25zaGlwcyBmYWxzZQ0KICBtb2RlbCB7DQogICAgbGVhZCA9IHBlcnNvbiAi0JrQtdGA0ZbQstC90LjQuiDQt9Cw0Y/QstC60LgiICLQmtC+0L7RgNC00LjQvdGD0ZQg0L/RltC00LPQvtGC0L7QstC60YMiDQogICAgbWFuYWdlciA9IHBlcnNvbiAi0JPRgNCw0L3RgtC+0LLQuNC5INC80LXQvdC10LTQttC10YAiICLQktC40LfQvdCw0YfQsNGUINGD0LzQvtCy0Lgg0LrQvtC90LrRg9GA0YHRgyINCiAgICBhdXRob3IgPSBwZXJzb24gItCU0L7RgdC70ZbQtNC90LjQuiIgItCT0L7RgtGD0ZQg0L3QsNGD0LrQvtCy0LjQuSDRgNC+0LfQtNGW0LsiDQogICAgcGFydG5lciA9IHBlcnNvbiAi0J/RgNC10LTRgdGC0LDQstC90LjQuiDQv9Cw0YDRgtC90LXRgNCwIiAi0J3QsNC00LDRlCDQvNCw0YLQtdGA0ZbQsNC70Lgg0Lkg0L/RltC00L/QuNGB0YPRlCINCiAgICBmaW4gPSBwZXJzb24gItCk0ZbQvdCw0L3RgdC+0LLQuNC5INGE0LDRhdGW0LLQtdGG0YwiICLQo9GC0L7Rh9C90Y7RlCDQsdGO0LTQttC10YIiDQogICAgcmV2ID0gcGVyc29uICLQktC90YPRgtGA0ZbRiNC90ZbQuSDRgNC10YbQtdC90LfQtdC90YIiICLQntGG0ZbQvdGO0ZQg0LPQvtGC0L7QstC90ZbRgdGC0YwiDQogICAgYWRtaW4gPSBwZXJzb24gItCQ0LTQvNGW0L3RltGB0YLRgNCw0YLQvtGAIiAi0JrQtdGA0YPRlCDQvtCx0LvRltC60L7QstC40LzQuCDQt9Cw0L/QuNGB0LDQvNC4Ig0KICAgIHBvcnRhbCA9IHNvZnR3YXJlU3lzdGVtICLQn9C+0YDRgtCw0Lsg0LrQvtC90LrRg9GA0YHRgyIgItCf0YPQsdC70ZbQutGD0ZQg0YPQvNC+0LLQuCDQuSDRiNCw0LHQu9C+0L3QuCIgIkV4dGVybmFsIg0KICAgIG9yY2lkID0gc29mdHdhcmVTeXN0ZW0gIk9SQ0lEIiAi0J3QsNC00LDRlCDQtNCw0L3RliDQv9GA0L7RhNGW0LvRjiIgIkV4dGVybmFsIg0KICAgIGtlcCA9IHNvZnR3YXJlU3lzdGVtICLQodC10YDQstGW0YEg0JrQldCfIiAi0J3QsNC60LvQsNC00LDRlCDQuSDQv9C10YDQtdCy0ZbRgNGP0ZQg0L/RltC00L/QuNGBIiAiRXh0ZXJuYWwiDQogICAgY2xvdWQgPSBzb2Z0d2FyZVN5c3RlbSAi0KXQvNCw0YDQvdC1INGB0YXQvtCy0LjRidC1IiAi0JfQsdC10YDRltCz0LDRlCDRhNCw0LnQu9C4INC/0LDRgNGC0L3QtdGA0ZbQsiIgIkV4dGVybmFsIg0KICAgIGdzID0gc29mdHdhcmVTeXN0ZW0gIkdyYW50U3luYyIgItCa0L7QvtGA0LTQuNC90YPRlCDQv9GW0LTQs9C+0YLQvtCy0LrRgyDQs9GA0LDQvdGC0L7QstC40YUg0LfQsNGP0LLQvtC6IiB7DQogICAgICB3ZWIgPSBjb250YWluZXIgItCS0LXQsdGW0L3RgtC10YDRhNC10LnRgSIgItCk0L7RgNC80Lgg0YPRh9Cw0YHQvdC40LrRltCyIiAiVHlwZVNjcmlwdCwgUmVhY3QiICJCcm93c2VyIg0KICAgICAgZGIgPSBjb250YWluZXIgItCR0LDQt9CwINC30LDRj9Cy0L7QuiIgItCS0ZbRgdGW0Lwg0YLQsNCx0LvQuNGG0Ywg0LfQsNGP0LLQutC4IiAiTWFyaWFEQiwgSW5ub0RCIiAiRGF0YWJhc2UiDQogICAgICB2YXVsdCA9IGNvbnRhaW5lciAi0JDRgNGF0ZbQsiDQutCy0LjRgtCw0L3RhtGW0LkiICLQlNC+0LrQsNC30Lgg0L/QtdGA0LXQstGW0YDQutC4INCa0JXQnyIgIlMzIE9iamVjdCBMb2NrIiAiU3RvcmFnZSINCiAgICAgIGFwaSA9IGNvbnRhaW5lciAiQVBJINC30LDRj9Cy0L7QuiIgItCX0LDRgdGC0L7RgdC+0LLRg9GUINC/0YDQsNCy0LjQu9CwINC30LDRj9Cy0LrQuCIgIkphdmEsIFNwcmluZyBCb290IiB7DQogICAgICAgIGdyb3VwICLQn9GA0LXQtNGB0YLQsNCy0LvQtdC90L3RjyIgew0KICAgICAgICAgIGdhdGUgPSBjb21wb25lbnQgItCS0YXRltC0INGWINC80LDRgNGI0YDRg9GC0LgiICLQn9C10YDQtdCy0ZbRgNGP0ZQg0YDQvtC70Ywg0ZYg0LTQvtGB0YLRg9C/IiAiU3ByaW5nIE1WQyINCiAgICAgICAgfQ0KICAgICAgICBncm91cCAi0JfQsNGB0YLQvtGB0YPQvdC+0Log0ZYg0LTQvtC80LXQvSIgew0KICAgICAgICAgIG1hbmFnZSA9IGNvbXBvbmVudCAi0KHRg9C/0YDQvtCy0ZbQtCDQt9Cw0Y/QstC60LgiICLQmtC+0L3RgtGA0L7Qu9GO0ZQg0LPQvtGC0L7QstC90ZbRgdGC0YwiICJKYXZhIg0KICAgICAgICAgIGVkaXQgPSBjb21wb25lbnQgItCg0LXQtNCw0LPRg9Cy0LDQvdC90Y8iICLQn9C10YDQtdCy0ZbRgNGP0ZQg0YLQtdC60YHRgiDRgNC+0LfQtNGW0LvRgyIgIkphdmEiDQogICAgICAgICAgc2lnbiA9IGNvbXBvbmVudCAi0J/RltC00L/QuNGB0LDQvdC90Y8iICLQpNGW0LrRgdGD0ZQg0YTRltC90LDQu9GM0L3RgyDQstC10YDRgdGW0Y4iICJKYXZhIg0KICAgICAgICB9DQogICAgICAgIGdyb3VwICLQhtC90YTRgNCw0YHRgtGA0YPQutGC0YPRgNCwIiB7DQogICAgICAgICAgY2FsbHMgPSBjb21wb25lbnQgItCQ0LTQsNC/0YLQtdGAINC60L7QvdC60YPRgNGB0YMiICLQhtC80L/QvtGA0YLRg9GUINGI0LDQsdC70L7QvdC4IiAiSFRUUCBDbGllbnQiDQogICAgICAgICAgZmlsZXMgPSBjb21wb25lbnQgItCQ0LTQsNC/0YLQtdGAINGE0LDQudC70ZbQsiIgItCf0LXRgNC10LTQsNGUINC00L7QutGD0LzQtdC90YLQuCIgIkhUVFAgQ2xpZW50Ig0KICAgICAgICAgIHJlcG8gPSBjb21wb25lbnQgItCh0YXQvtCy0LjRidC1INC30LDRj9Cy0L7QuiIgItCS0LjQutC+0L3Rg9GUINGC0YDQsNC90LfQsNC60YbRltGXIiAiSkRCQyINCiAgICAgICAgICBwcm9maWxlID0gY29tcG9uZW50ICLQkNC00LDQv9GC0LXRgCBPUkNJRCIgItCn0LjRgtCw0ZQg0L/RgNC+0YTRltC70YwiICJIVFRQIENsaWVudCINCiAgICAgICAgICBjZXJ0ID0gY29tcG9uZW50ICLQkNC00LDQv9GC0LXRgCDQmtCV0J8iICLQntGC0YDQuNC80YPRlCDQv9GW0LTQv9C40YEiICJIVFRQIENsaWVudCINCiAgICAgICAgICBhdWRpdCA9IGNvbXBvbmVudCAi0JDRgNGF0ZbQstGD0LLQsNC90L3RjyDQutCy0LjRgtCw0L3RhtGW0LkiICLQpNGW0LrRgdGD0ZQg0LTQvtC60LDQtyDQv9C10YDQtdCy0ZbRgNC60LgiICJTMyBTREsiDQogICAgICAgIH0NCiAgICAgIH0NCiAgICB9DQogICAgbGVhZCAtPiBncyAi0KDQvtC30L/QvtC00ZbQu9GP0ZQg0YDQvtC30LTRltC70LgiDQogICAgbWFuYWdlciAtPiBncyAi0JfQsNC00LDRlCDQstC40LzQvtCz0LgiDQogICAgYXV0aG9yIC0+IGdzICLQoNC10LTQsNCz0YPRlCDRgNC+0LfQtNGW0LsiDQogICAgcGFydG5lciAtPiBncyAi0J/RltC00L/QuNGB0YPRlCDQv9Cw0LrQtdGCIg0KICAgIGZpbiAtPiBncyAi0KPRgtC+0YfQvdGO0ZQg0YHRg9C80LgiDQogICAgcmV2IC0+IGdzICLQn9C+0LTQsNGUINCy0LjRgdC90L7QstC+0LoiDQogICAgYWRtaW4gLT4gZ3MgItCf0YDQuNC30L3QsNGH0LDRlCDRgNC+0LvRliINCiAgICBncyAtPiBwb3J0YWwgItCe0YLRgNC40LzRg9GUINGD0LzQvtCy0LgiDQogICAgZ3MgLT4gb3JjaWQgItCn0LjRgtCw0ZQg0L/RgNC+0YTRltC70YwiDQogICAgZ3MgLT4ga2VwICLQl9Cw0L/QuNGC0YPRlCDQv9GW0LTQv9C40YEiDQogICAgZ3MgLT4gY2xvdWQgItCf0LXRgNC10LTQsNGUINGE0LDQudC70LgiDQogICAgbGVhZCAtPiB3ZWIgItCg0L7Qt9C/0L7QtNGW0LvRj9GUINGA0L7Qt9C00ZbQu9C4IiAiSFRUUFMiDQogICAgbWFuYWdlciAtPiB3ZWIgItCX0LDQtNCw0ZQg0LLQuNC80L7Qs9C4IiAiSFRUUFMiDQogICAgYXV0aG9yIC0+IHdlYiAi0KDQtdC00LDQs9GD0ZQg0YDQvtC30LTRltC7IiAiSFRUUFMiDQogICAgcGFydG5lciAtPiB3ZWIgItCf0ZbQtNC/0LjRgdGD0ZQg0L/QsNC60LXRgiIgIkhUVFBTIg0KICAgIGZpbiAtPiB3ZWIgItCj0YLQvtGH0L3RjtGUINGB0YPQvNC4IiAiSFRUUFMiDQogICAgcmV2IC0+IHdlYiAi0J/QvtC00LDRlCDQstC40YHQvdC+0LLQvtC6IiAiSFRUUFMiDQogICAgYWRtaW4gLT4gd2ViICLQn9GA0LjQt9C90LDRh9Cw0ZQg0YDQvtC70ZYiICJIVFRQUyINCiAgICB3ZWIgLT4gcGFydG5lciAi0J/QvtC60LDQt9GD0ZQg0YDQtdC30YPQu9GM0YLQsNGCIiAi0JXQutGA0LDQvSINCiAgICB3ZWIgLT4gYXBpICLQn9C10YDQtdC00LDRlCDQt9Cw0L/QuNGC0LgiICJKU09OIC8gSFRUUFMiDQogICAgYXBpIC0+IHdlYiAi0J/QvtCy0LXRgNGC0LDRlCDRgdGC0LDQvSIgIkpTT04gLyBIVFRQUyINCiAgICBhcGkgLT4gZGIgItCn0LjRgtCw0ZQg0Lkg0LfQsNC/0LjRgdGD0ZQiICJTUUwgLyBUTFMiDQogICAgYXBpIC0+IHZhdWx0ICLQkNGA0YXRltCy0YPRlCDQutCy0LjRgtCw0L3RhtGW0Y4iICJTMyAvIEhUVFBTIg0KICAgIGFwaSAtPiBwb3J0YWwgItCn0LjRgtCw0ZQg0YPQvNC+0LLQuCIgIkdFVCAvIEhUVFBTIg0KICAgIGFwaSAtPiBvcmNpZCAi0KfQuNGC0LDRlCDQv9GA0L7RhNGW0LvRjCIgIkdFVCAvIEhUVFBTIg0KICAgIGFwaSAtPiBrZXAgItCf0ZbQtNC/0LjRgdGD0ZQg0L/QsNC60LXRgiIgIkhUVFBTIg0KICAgIGFwaSAtPiBjbG91ZCAi0J/QtdGA0LXQtNCw0ZQg0YTQsNC50LvQuCIgIkhUVFBTIg0KICAgIHdlYiAtPiBnYXRlICLQn9C+0LTQsNGUINC30LDQv9C40YIiICJIVFRQUyINCiAgICBnYXRlIC0+IG1hbmFnZSAi0J/QtdGA0LXQtNCw0ZQg0LTRltGOIg0KICAgIGdhdGUgLT4gZWRpdCAi0J/QvtC00LDRlCDQt9C80ZbQvdC4Ig0KICAgIGdhdGUgLT4gc2lnbiAi0J/QtdGA0LXQtNCw0ZQg0LfQs9C+0LTRgyINCiAgICBtYW5hZ2UgLT4gY2FsbHMgItCX0LDQv9C40YLRg9GUINGD0LzQvtCy0LgiDQogICAgbWFuYWdlIC0+IGZpbGVzICLQndCw0LTQsNGUINGE0LDQudC7Ig0KICAgIG1hbmFnZSAtPiByZXBvICLQntC90L7QstC70Y7RlCDRgdGC0LDQvSINCiAgICBlZGl0IC0+IHJlcG8gItCX0LHQtdGA0ZbQs9Cw0ZQg0YLQtdC60YHRgiINCiAgICBlZGl0IC0+IHByb2ZpbGUgItCG0LzQv9C+0YDRgtGD0ZQg0LTQsNC90ZYiDQogICAgc2lnbiAtPiByZXBvICLQpNGW0LrRgdGD0ZQg0LLQtdGA0YHRltGOIg0KICAgIHNpZ24gLT4gY2VydCAi0JfQsNC/0LjRgtGD0ZQg0JrQldCfIg0KICAgIHNpZ24gLT4gYXVkaXQgItCQ0YDRhdGW0LLRg9GUINC00L7QutCw0LciDQogICAgY2FsbHMgLT4gcG9ydGFsICLQp9C40YLQsNGUINGD0LzQvtCy0LgiICJIVFRQUyINCiAgICBmaWxlcyAtPiBjbG91ZCAi0J/QtdGA0LXQtNCw0ZQg0YTQsNC50LsiICJIVFRQUyINCiAgICByZXBvIC0+IGRiICLQl9Cw0L/QuNGB0YPRlCDQtNCw0L3RliIgIlNRTCAvIFRMUyINCiAgICBwcm9maWxlIC0+IG9yY2lkICLQp9C40YLQsNGUINC00LDQvdGWIiAiSFRUUFMiDQogICAgY2VydCAtPiBrZXAgItCd0LDQutC70LDQtNCw0ZQg0JrQldCfIiAiSFRUUFMiDQogICAgYXVkaXQgLT4gdmF1bHQgItCf0LjRiNC1INC60LLQuNGC0LDQvdGG0ZbRjiIgIlMzIC8gSFRUUFMiDQogICAgcHJvZCA9IGRlcGxveW1lbnRFbnZpcm9ubWVudCAiUHJvZHVjdGlvbiIgew0KICAgICAgZGVwbG95bWVudE5vZGUgItCf0YDQuNGB0YLRgNGW0Lkg0YPRh9Cw0YHQvdC40LrQsCIgItCg0L7QsdC+0YfQtSDQvNGW0YHRhtC1IiAi0J/QmiDQsNCx0L4g0YHQvNCw0YDRgtGE0L7QvSIgew0KICAgICAgICBkZXBsb3ltZW50Tm9kZSAi0JHRgNCw0YPQt9C10YAiICLQktC40LrQvtC90YPRlCDRltC90YLQtdGA0YTQtdC50YEiICJDaHJvbWUsIEZpcmVmb3giIHsNCiAgICAgICAgICBjb250YWluZXJJbnN0YW5jZSB3ZWINCiAgICAgICAgfQ0KICAgICAgfQ0KICAgICAgZGVwbG95bWVudE5vZGUgItCf0YDQuNCy0LDRgtC90LAg0LzQtdGA0LXQttCwIiAi0KHQtdGA0LLQtdGA0L3QsCDRh9Cw0YHRgtC40L3QsCIgIlRDUC9JUCIgew0KICAgICAgICBkZXBsb3ltZW50Tm9kZSAi0KHQtdGA0LLQtdGAINC30LDRgdGC0L7RgdGD0L3QutGDIiAi0J7QsdGA0L7QsdC70Y/RlCDQt9Cw0L/QuNGC0LgiICJMaW51eCwgSlZNIiB7DQogICAgICAgICAgY29udGFpbmVySW5zdGFuY2UgYXBpDQogICAgICAgIH0NCiAgICAgICAgZGVwbG95bWVudE5vZGUgItCh0LXQs9C80LXQvdGCINC00LDQvdC40YUiICLQlNC+0YHRgtGD0L8g0LfQsCDRgNC+0LvQu9GOIEFQSSIgIlZMQU4iIHsNCiAgICAgICAgICBkZXBsb3ltZW50Tm9kZSAi0KHQtdGA0LLQtdGAINCR0JQiICLQktC40LrQvtC90YPRlCDRgtGA0LDQvdC30LDQutGG0ZbRlyIgIkxpbnV4LCBNYXJpYURCIiB7DQogICAgICAgICAgICBjb250YWluZXJJbnN0YW5jZSBkYg0KICAgICAgICAgIH0NCiAgICAgICAgICBkZXBsb3ltZW50Tm9kZSAi0JLRg9C30L7QuyDQsNGA0YXRltCy0YMiICLQl9Cw0YXQuNGJ0LDRlCDQutCy0LjRgtCw0L3RhtGW0ZciICJNaW5JTywgT2JqZWN0IExvY2siIHsNCiAgICAgICAgICAgIGNvbnRhaW5lckluc3RhbmNlIHZhdWx0DQogICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICB9DQogICAgfQ0KICB9DQogIHZpZXdzIHsNCiAgICBzeXN0ZW1Db250ZXh0IGdzICJDb250ZXh0IiAi0KHQuNGB0YLQtdC80L3QuNC5INC60L7QvdGC0LXQutGB0YIgR3JhbnRTeW5jIiB7DQogICAgICBpbmNsdWRlICoNCiAgICAgIGF1dG9MYXlvdXQgbHINCiAgICB9DQogICAgY29udGFpbmVyIGdzICJDb250YWluZXJzIiAi0JrQvtC90YLQtdC50L3QtdGA0LggR3JhbnRTeW5jIiB7DQogICAgICBpbmNsdWRlICoNCiAgICAgIGF1dG9MYXlvdXQgbHINCiAgICB9DQogICAgY29tcG9uZW50IGFwaSAiQ29tcG9uZW50cyIgItCa0L7QvNC/0L7QvdC10L3RgtC4IEFQSSDQt9Cw0Y/QstC+0LoiIHsNCiAgICAgIGluY2x1ZGUgKg0KICAgICAgYXV0b0xheW91dCBscg0KICAgIH0NCiAgICBkeW5hbWljIGdzICJVQzEyIiAiVUMtMTIuINCf0ZbQtNC/0LjRgdCw0YLQuCDQuSDQt9Cw0YTRltC60YHRg9Cy0LDRgtC4INGE0ZbQvdCw0LvRjNC90YMg0LLQtdGA0YHRltGOIiB7DQogICAgICAxOiBwYXJ0bmVyIC0+IHdlYiAi0J7QsdC40YDQsNGUINC/0LDQutC10YIiDQogICAgICAyOiB3ZWIgLT4gYXBpICLQl9Cw0L/QuNGC0YPRlCDQtNC+0L/Rg9GB0LoiDQogICAgICAzOiBhcGkgLT4gZGIgItCn0LjRgtCw0ZQg0LfQsNGP0LLQutGDINGWINC/0YDQsNCy0LAiDQogICAgICA0OiBhcGkgLT4gd2ViICLQndCw0LTQsNGUINC00L7Qv9GD0YHQuiINCiAgICAgIDU6IHBhcnRuZXIgLT4gd2ViICLQn9GW0LTRgtCy0LXRgNC00LbRg9GUINCa0JXQnyINCiAgICAgIDY6IHdlYiAtPiBhcGkgItCf0LXRgNC10LTQsNGUINC30LPQvtC00YMiDQogICAgICA3OiBhcGkgLT4ga2VwICLQl9Cw0L/QuNGC0YPRlCDQv9GW0LTQv9C40YEg0ZYg0L/QtdGA0LXQstGW0YDQutGDIg0KICAgICAgODogYXBpIC0+IHZhdWx0ICLQl9Cx0LXRgNGW0LPQsNGUINC60LLQuNGC0LDQvdGG0ZbRjiINCiAgICAgIDk6IGFwaSAtPiBkYiAi0KTRltC60YHRg9GUINCy0LXRgNGB0ZbRjiDRgtCwINC10YLQsNC/Ig0KICAgICAgMTA6IGFwaSAtPiB3ZWIgItCf0L7QstC10YDRgtCw0ZQg0L3QvtC80LXRgCDQstC10YDRgdGW0ZciDQogICAgICAxMTogd2ViIC0+IHBhcnRuZXIgItCf0L7QutCw0LfRg9GUINC/0ZbQtNC/0LjRgdCw0L3RgyDQstC10YDRgdGW0Y4iDQogICAgICBhdXRvTGF5b3V0IGxyDQogICAgfQ0KICAgIGRlcGxveW1lbnQgZ3MgcHJvZCAiUHJvZHVjdGlvblZpZXciICLQoNC+0LfQs9C+0YDRgtCw0L3QvdGPIEdyYW50U3luYyDRgyBQcm9kdWN0aW9uIiB7DQogICAgICBpbmNsdWRlICoNCiAgICAgIGF1dG9MYXlvdXQgdGINCiAgICB9DQogICAgc3R5bGVzIHsNCiAgICAgIGVsZW1lbnQgIkVsZW1lbnQiIHsNCiAgICAgICAgY29sb3IgI2ZmZmZmZg0KICAgICAgICBzdHJva2UgIzU1NTU1NQ0KICAgICAgICBtZXRhZGF0YSB0cnVlDQogICAgICB9DQogICAgICBlbGVtZW50ICJQZXJzb24iIHsNCiAgICAgICAgc2hhcGUgUGVyc29uDQogICAgICAgIGJhY2tncm91bmQgIzA4NDI3Yg0KICAgICAgfQ0KICAgICAgZWxlbWVudCAiU29mdHdhcmUgU3lzdGVtIiB7DQogICAgICAgIGJhY2tncm91bmQgIzIxNjdhNQ0KICAgICAgfQ0KICAgICAgZWxlbWVudCAiRXh0ZXJuYWwiIHsNCiAgICAgICAgYmFja2dyb3VuZCAjNjI2Yzc3DQogICAgICB9DQogICAgICBlbGVtZW50ICJDb250YWluZXIiIHsNCiAgICAgICAgYmFja2dyb3VuZCAjMjE2N2E1DQogICAgICB9DQogICAgICBlbGVtZW50ICJCcm93c2VyIiB7DQogICAgICAgIHNoYXBlIFdlYkJyb3dzZXINCiAgICAgIH0NCiAgICAgIGVsZW1lbnQgIkRhdGFiYXNlIiB7DQogICAgICAgIHNoYXBlIEN5bGluZGVyDQogICAgICB9DQogICAgICBlbGVtZW50ICJTdG9yYWdlIiB7DQogICAgICAgIHNoYXBlIEZvbGRlcg0KICAgICAgfQ0KICAgICAgZWxlbWVudCAiQ29tcG9uZW50IiB7DQogICAgICAgIGJhY2tncm91bmQgI2MyZGVmNQ0KICAgICAgICBjb2xvciAjMDAwMDAwDQogICAgICB9DQogICAgICBlbGVtZW50ICJEZXBsb3ltZW50IE5vZGUiIHsNCiAgICAgICAgY29sb3IgIzAwMDAwMA0KICAgICAgICBiYWNrZ3JvdW5kICNmZmZmZmYNCiAgICAgIH0NCiAgICAgIHJlbGF0aW9uc2hpcCAiUmVsYXRpb25zaGlwIiB7DQogICAgICAgIHN0eWxlIHNvbGlkDQogICAgICAgIGNvbG9yICM1NTU1NTUNCiAgICAgIH0NCiAgICB9DQogIH0NCn0=",
+    "structurizr.inspection.error" : "0",
     "structurizr.inspection.info" : "0",
     "structurizr.inspection.ignore" : "0",
     "structurizr.inspection.warning" : "0"
   },
   "views" : {
     "componentViews" : [ {
-      "automaticLayout" : {
-        "applied" : false,
-        "edgeSeparation" : 0,
-        "implementation" : "Graphviz",
-        "nodeSeparation" : 300,
-        "rankDirection" : "LeftRight",
-        "rankSeparation" : 300,
-        "vertices" : false
-      },
       "containerId" : "16",
       "description" : "Компоненти API заявок",
+      "dimensions" : {
+        "height" : 3010,
+        "width" : 4140
+      },
       "elements" : [ {
         "id" : "8",
-        "x" : 0,
-        "y" : 0
+        "x" : 3580,
+        "y" : 130
       }, {
         "id" : "9",
-        "x" : 0,
-        "y" : 0
+        "x" : 3580,
+        "y" : 1510
       }, {
         "id" : "10",
-        "x" : 0,
-        "y" : 0
+        "x" : 3580,
+        "y" : 1970
       }, {
         "id" : "11",
-        "x" : 0,
-        "y" : 0
+        "x" : 3580,
+        "y" : 590
       }, {
         "id" : "13",
-        "x" : 0,
-        "y" : 0
+        "x" : 80,
+        "y" : 1350
       }, {
         "id" : "14",
-        "x" : 0,
-        "y" : 0
+        "x" : 3580,
+        "y" : 1050
       }, {
         "id" : "15",
-        "x" : 0,
-        "y" : 0
+        "x" : 3580,
+        "y" : 2430
       }, {
         "id" : "17",
-        "x" : 0,
-        "y" : 0
+        "x" : 930,
+        "y" : 1350
       }, {
         "id" : "18",
-        "x" : 0,
-        "y" : 0
+        "x" : 1790,
+        "y" : 540
       }, {
         "id" : "19",
-        "x" : 0,
-        "y" : 0
+        "x" : 1790,
+        "y" : 1520
       }, {
         "id" : "20",
-        "x" : 0,
-        "y" : 0
+        "x" : 1790,
+        "y" : 2260
       }, {
         "id" : "21",
-        "x" : 0,
-        "y" : 0
+        "x" : 2650,
+        "y" : 130
       }, {
         "id" : "22",
-        "x" : 0,
-        "y" : 0
+        "x" : 2650,
+        "y" : 590
       }, {
         "id" : "23",
-        "x" : 0,
-        "y" : 0
+        "x" : 2650,
+        "y" : 1050
       }, {
         "id" : "24",
-        "x" : 0,
-        "y" : 0
+        "x" : 2650,
+        "y" : 1510
       }, {
         "id" : "25",
-        "x" : 0,
-        "y" : 0
+        "x" : 2650,
+        "y" : 1970
       }, {
         "id" : "26",
-        "x" : 0,
-        "y" : 0
+        "x" : 2650,
+        "y" : 2430
       } ],
       "externalContainerBoundariesVisible" : false,
       "key" : "Components",
@@ -835,13 +887,16 @@
       }, {
         "id" : "59"
       }, {
-        "id" : "60"
+        "id" : "60",
+        "position" : 39
       }, {
-        "id" : "61"
+        "id" : "61",
+        "position" : 39
       }, {
         "id" : "62"
       }, {
-        "id" : "63"
+        "id" : "63",
+        "position" : 39
       }, {
         "id" : "64"
       }, {
@@ -861,7 +916,6 @@
       } ]
     } ],
     "configuration" : {
-      "branding" : { },
       "styles" : {
         "elements" : [ {
           "shape" : "WebBrowser",
@@ -882,14 +936,18 @@
           "tag" : "Deployment Node"
         }, {
           "color" : "#ffffff",
+          "fontSize" : 27,
+          "height" : 240,
           "metadata" : true,
           "stroke" : "#555555",
-          "tag" : "Element"
+          "tag" : "Element",
+          "width" : 400
         }, {
           "background" : "#626c77",
           "tag" : "External"
         }, {
           "background" : "#08427b",
+          "height" : 360,
           "shape" : "Person",
           "tag" : "Person"
         }, {
@@ -901,134 +959,153 @@
         } ],
         "relationships" : [ {
           "color" : "#555555",
+          "fontSize" : 25,
           "style" : "Solid",
-          "tag" : "Relationship"
+          "tag" : "Relationship",
+          "thickness" : 3,
+          "width" : 285
         } ]
       },
       "terminology" : { }
     },
     "containerViews" : [ {
-      "automaticLayout" : {
-        "applied" : false,
-        "edgeSeparation" : 0,
-        "implementation" : "Graphviz",
-        "nodeSeparation" : 300,
-        "rankDirection" : "LeftRight",
-        "rankSeparation" : 300,
-        "vertices" : false
-      },
       "description" : "Контейнери GrantSync",
+      "dimensions" : {
+        "height" : 3350,
+        "width" : 3630
+      },
       "elements" : [ {
         "id" : "1",
-        "x" : 0,
-        "y" : 0
+        "x" : 90,
+        "y" : 100
       }, {
         "id" : "2",
-        "x" : 0,
-        "y" : 0
+        "x" : 975,
+        "y" : 90
       }, {
         "id" : "3",
-        "x" : 0,
-        "y" : 0
+        "x" : 1840,
+        "y" : 100
       }, {
         "id" : "4",
-        "x" : 0,
-        "y" : 0
+        "x" : 80,
+        "y" : 1350
       }, {
         "id" : "5",
-        "x" : 0,
-        "y" : 0
+        "x" : 90,
+        "y" : 2690
       }, {
         "id" : "6",
-        "x" : 0,
-        "y" : 0
+        "x" : 975,
+        "y" : 2750
       }, {
         "id" : "7",
-        "x" : 0,
-        "y" : 0
+        "x" : 1850,
+        "y" : 2690
       }, {
         "id" : "8",
-        "x" : 0,
-        "y" : 0
+        "x" : 3090,
+        "y" : 280
       }, {
         "id" : "9",
-        "x" : 0,
-        "y" : 0
+        "x" : 3090,
+        "y" : 1090
       }, {
         "id" : "10",
-        "x" : 0,
-        "y" : 0
+        "x" : 3090,
+        "y" : 1890
       }, {
         "id" : "11",
-        "x" : 0,
-        "y" : 0
+        "x" : 3090,
+        "y" : 2670
       }, {
         "id" : "13",
-        "x" : 0,
-        "y" : 0
+        "x" : 975,
+        "y" : 1410
       }, {
         "id" : "14",
-        "x" : 0,
-        "y" : 0
+        "x" : 1990,
+        "y" : 785
       }, {
         "id" : "15",
-        "x" : 0,
-        "y" : 0
+        "x" : 1990,
+        "y" : 2090
       }, {
         "id" : "16",
-        "x" : 0,
-        "y" : 0
+        "x" : 2050,
+        "y" : 1410
       } ],
       "externalSoftwareSystemBoundariesVisible" : false,
       "key" : "Containers",
       "name" : "Container View: GrantSync",
       "order" : 2,
       "relationships" : [ {
-        "id" : "38"
+        "id" : "38",
+        "position" : 27
       }, {
-        "id" : "39"
+        "id" : "39",
+        "position" : 27
       }, {
-        "id" : "40"
+        "id" : "40",
+        "position" : 27
       }, {
-        "id" : "41"
+        "id" : "41",
+        "vertices" : [ {
+          "x" : 700,
+          "y" : 1340
+        } ]
       }, {
-        "id" : "42"
+        "id" : "42",
+        "position" : 27
       }, {
-        "id" : "43"
+        "id" : "43",
+        "position" : 27
       }, {
-        "id" : "44"
+        "id" : "44",
+        "position" : 27
       }, {
-        "id" : "45"
+        "id" : "45",
+        "vertices" : [ {
+          "x" : 700,
+          "y" : 1720
+        } ]
       }, {
-        "id" : "46"
+        "id" : "46",
+        "vertices" : [ {
+          "x" : 1710,
+          "y" : 1330
+        } ]
       }, {
-        "id" : "47"
+        "id" : "47",
+        "vertices" : [ {
+          "x" : 1710,
+          "y" : 1760
+        } ]
       }, {
         "id" : "48"
       }, {
         "id" : "49"
       }, {
-        "id" : "50"
+        "id" : "50",
+        "position" : 72
       }, {
-        "id" : "51"
+        "id" : "51",
+        "position" : 72
       }, {
-        "id" : "52"
+        "id" : "52",
+        "position" : 72
       }, {
-        "id" : "53"
+        "id" : "53",
+        "position" : 72
       } ],
       "softwareSystemId" : "12"
     } ],
     "deploymentViews" : [ {
-      "automaticLayout" : {
-        "applied" : false,
-        "edgeSeparation" : 0,
-        "implementation" : "Graphviz",
-        "nodeSeparation" : 300,
-        "rankDirection" : "TopBottom",
-        "rankSeparation" : 300,
-        "vertices" : false
-      },
       "description" : "Розгортання GrantSync у Production",
+      "dimensions" : {
+        "height" : 2900,
+        "width" : 2450
+      },
       "elements" : [ {
         "id" : "72",
         "x" : 0,
@@ -1039,8 +1116,8 @@
         "y" : 0
       }, {
         "id" : "74",
-        "x" : 0,
-        "y" : 0
+        "x" : 1010,
+        "y" : 190
       }, {
         "id" : "75",
         "x" : 0,
@@ -1051,8 +1128,8 @@
         "y" : 0
       }, {
         "id" : "77",
-        "x" : 0,
-        "y" : 0
+        "x" : 1010,
+        "y" : 1180
       }, {
         "id" : "80",
         "x" : 0,
@@ -1063,25 +1140,33 @@
         "y" : 0
       }, {
         "id" : "82",
-        "x" : 0,
-        "y" : 0
+        "x" : 260,
+        "y" : 2090
       }, {
         "id" : "84",
         "x" : 0,
         "y" : 0
       }, {
         "id" : "85",
-        "x" : 0,
-        "y" : 0
+        "x" : 1760,
+        "y" : 2090
       } ],
       "environment" : "Production",
       "key" : "ProductionView",
       "name" : "Deployment View: GrantSync - Production",
       "order" : 5,
       "relationships" : [ {
-        "id" : "78"
+        "id" : "78",
+        "vertices" : [ {
+          "x" : 1610,
+          "y" : 780
+        } ]
       }, {
-        "id" : "79"
+        "id" : "79",
+        "vertices" : [ {
+          "x" : 810,
+          "y" : 780
+        } ]
       }, {
         "id" : "83"
       }, {
@@ -1090,41 +1175,36 @@
       "softwareSystemId" : "12"
     } ],
     "dynamicViews" : [ {
-      "automaticLayout" : {
-        "applied" : false,
-        "edgeSeparation" : 0,
-        "implementation" : "Graphviz",
-        "nodeSeparation" : 300,
-        "rankDirection" : "LeftRight",
-        "rankSeparation" : 300,
-        "vertices" : false
-      },
       "description" : "UC-12. Підписати й зафіксувати фінальну версію",
+      "dimensions" : {
+        "height" : 2910,
+        "width" : 3210
+      },
       "elementId" : "12",
       "elements" : [ {
         "id" : "4",
-        "x" : 0,
-        "y" : 0
+        "x" : 100,
+        "y" : 420
       }, {
         "id" : "10",
-        "x" : 0,
-        "y" : 0
+        "x" : 160,
+        "y" : 1790
       }, {
         "id" : "13",
-        "x" : 0,
-        "y" : 0
+        "x" : 1430,
+        "y" : 480
       }, {
         "id" : "14",
-        "x" : 0,
-        "y" : 0
+        "x" : 2670,
+        "y" : 1790
       }, {
         "id" : "15",
-        "x" : 0,
-        "y" : 0
+        "x" : 1430,
+        "y" : 2520
       }, {
         "id" : "16",
-        "x" : 0,
-        "y" : 0
+        "x" : 1430,
+        "y" : 1790
       } ],
       "externalBoundariesVisible" : false,
       "key" : "UC12",
@@ -1134,32 +1214,56 @@
         "description" : "Обирає пакет",
         "id" : "41",
         "order" : "1",
-        "response" : false
+        "response" : false,
+        "vertices" : [ {
+          "x" : 940,
+          "y" : 185
+        } ]
       }, {
         "description" : "Запитує допуск",
         "id" : "46",
         "order" : "2",
-        "response" : false
+        "response" : false,
+        "vertices" : [ {
+          "x" : 755,
+          "y" : 1240
+        } ]
       }, {
         "description" : "Читає заявку і права",
         "id" : "48",
         "order" : "3",
-        "response" : false
+        "response" : false,
+        "vertices" : [ {
+          "x" : 2240,
+          "y" : 1690
+        } ]
       }, {
         "description" : "Надає допуск",
         "id" : "47",
         "order" : "4",
-        "response" : false
+        "response" : false,
+        "vertices" : [ {
+          "x" : 1330,
+          "y" : 1240
+        } ]
       }, {
         "description" : "Підтверджує КЕП",
         "id" : "41",
         "order" : "5",
-        "response" : false
+        "response" : false,
+        "vertices" : [ {
+          "x" : 940,
+          "y" : 595
+        } ]
       }, {
         "description" : "Передає згоду",
         "id" : "46",
         "order" : "6",
-        "response" : false
+        "response" : false,
+        "vertices" : [ {
+          "x" : 1900,
+          "y" : 1240
+        } ]
       }, {
         "description" : "Запитує підпис і перевірку",
         "id" : "52",
@@ -1174,105 +1278,123 @@
         "description" : "Фіксує версію та етап",
         "id" : "48",
         "order" : "9",
-        "response" : false
+        "response" : false,
+        "vertices" : [ {
+          "x" : 2240,
+          "y" : 2160
+        } ]
       }, {
         "description" : "Повертає номер версії",
         "id" : "47",
         "order" : "10",
-        "response" : false
+        "response" : false,
+        "vertices" : [ {
+          "x" : 2470,
+          "y" : 1240
+        } ]
       }, {
         "description" : "Показує підписану версію",
         "id" : "45",
         "order" : "11",
-        "response" : false
+        "response" : false,
+        "vertices" : [ {
+          "x" : 940,
+          "y" : 865
+        } ]
       } ]
     } ],
     "systemContextViews" : [ {
-      "automaticLayout" : {
-        "applied" : false,
-        "edgeSeparation" : 0,
-        "implementation" : "Graphviz",
-        "nodeSeparation" : 300,
-        "rankDirection" : "LeftRight",
-        "rankSeparation" : 300,
-        "vertices" : false
-      },
       "description" : "Системний контекст GrantSync",
+      "dimensions" : {
+        "height" : 2920,
+        "width" : 3110
+      },
       "elements" : [ {
         "id" : "1",
-        "x" : 0,
-        "y" : 0
+        "x" : 80,
+        "y" : 160
       }, {
         "id" : "2",
-        "x" : 0,
-        "y" : 0
+        "x" : 850,
+        "y" : 80
       }, {
         "id" : "3",
-        "x" : 0,
-        "y" : 0
+        "x" : 1840,
+        "y" : 80
       }, {
         "id" : "4",
-        "x" : 0,
-        "y" : 0
+        "x" : 70,
+        "y" : 960
       }, {
         "id" : "5",
-        "x" : 0,
-        "y" : 0
+        "x" : 70,
+        "y" : 1740
       }, {
         "id" : "6",
-        "x" : 0,
-        "y" : 0
+        "x" : 100,
+        "y" : 2440
       }, {
         "id" : "7",
-        "x" : 0,
-        "y" : 0
+        "x" : 1320,
+        "y" : 2460
       }, {
         "id" : "8",
-        "x" : 0,
-        "y" : 0
+        "x" : 2600,
+        "y" : 150
       }, {
         "id" : "9",
-        "x" : 0,
-        "y" : 0
+        "x" : 2610,
+        "y" : 940
       }, {
         "id" : "10",
-        "x" : 0,
-        "y" : 0
+        "x" : 2610,
+        "y" : 1770
       }, {
         "id" : "11",
-        "x" : 0,
-        "y" : 0
+        "x" : 2600,
+        "y" : 2500
       }, {
         "id" : "12",
-        "x" : 0,
-        "y" : 0
+        "x" : 1330,
+        "y" : 1320
       } ],
       "enterpriseBoundaryVisible" : true,
       "key" : "Context",
       "name" : "System Context View: GrantSync",
       "order" : 1,
       "relationships" : [ {
-        "id" : "27"
+        "id" : "27",
+        "position" : 31
       }, {
-        "id" : "28"
+        "id" : "28",
+        "position" : 31
       }, {
-        "id" : "29"
+        "id" : "29",
+        "position" : 31
       }, {
-        "id" : "30"
+        "id" : "30",
+        "position" : 31
       }, {
-        "id" : "31"
+        "id" : "31",
+        "position" : 31
       }, {
-        "id" : "32"
+        "id" : "32",
+        "position" : 31
       }, {
-        "id" : "33"
+        "id" : "33",
+        "position" : 31
       }, {
-        "id" : "34"
+        "id" : "34",
+        "position" : 68
       }, {
-        "id" : "35"
+        "id" : "35",
+        "position" : 68
       }, {
-        "id" : "36"
+        "id" : "36",
+        "position" : 68
       }, {
-        "id" : "37"
+        "id" : "37",
+        "position" : 68
       } ],
       "softwareSystemId" : "12"
     } ]
