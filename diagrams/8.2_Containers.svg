@@ -1,0 +1,169 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1450 1480" width="1450" height="1480" font-family="Arial,sans-serif"><rect width="100%" height="100%" fill="white"/>
+<rect x="550" y="300" width="875" height="1070" rx="0" fill="none" stroke="#4987c4" stroke-width="2"/>
+<text x="562" y="1334.04" text-anchor="start" font-size="22" font-weight="700" fill="#135893">GrantSync</text>
+<text x="562" y="1357.44" text-anchor="start" font-size="17" font-weight="400" fill="#313131">[Software System]</text>
+<ellipse cx="160.0" cy="43.0" rx="33.0" ry="33.0" fill="#08427b" stroke="none" stroke-width="2"/>
+<rect x="17.0" y="68.0" width="286" height="124" rx="35" fill="#08427b" stroke="none" stroke-width="2"/>
+<text x="160" y="115.5" text-anchor="middle" font-size="25" font-weight="700" fill="white">Керівник заявки</text>
+<text x="160" y="137.94" text-anchor="middle" font-size="17" font-weight="400" fill="white">[Person]</text>
+<text x="160" y="161.4" text-anchor="middle" font-size="20" font-weight="400" fill="white">Координує підготовку</text>
+<polyline points="303,130 476,130 573,621" stroke="#545454" stroke-width="2" fill="none"/><polygon points="573,621 565.0368189014001,609.485324720562 575.9862557882839,607.3221976777356" fill="#545454"/>
+<ellipse cx="160.0" cy="233.0" rx="33.0" ry="33.0" fill="#08427b" stroke="none" stroke-width="2"/>
+<rect x="17.0" y="258.0" width="286" height="124" rx="35" fill="#08427b" stroke="none" stroke-width="2"/>
+<text x="160" y="305.5" text-anchor="middle" font-size="25" font-weight="700" fill="white">Грантовий менеджер</text>
+<text x="160" y="327.94" text-anchor="middle" font-size="17" font-weight="400" fill="white">[Person]</text>
+<text x="160" y="351.4" text-anchor="middle" font-size="20" font-weight="400" fill="white">Визначає умови конкурсу</text>
+<polyline points="303,320 476,320 573,651" stroke="#545454" stroke-width="2" fill="none"/><polygon points="573,651 564.0338536850181,640.2478736866452 574.7444771509818,637.109110918674" fill="#545454"/>
+<ellipse cx="160.0" cy="423.0" rx="33.0" ry="33.0" fill="#08427b" stroke="none" stroke-width="2"/>
+<rect x="17.0" y="448.0" width="286" height="124" rx="35" fill="#08427b" stroke="none" stroke-width="2"/>
+<text x="160" y="495.5" text-anchor="middle" font-size="25" font-weight="700" fill="white">Дослідник</text>
+<text x="160" y="517.94" text-anchor="middle" font-size="17" font-weight="400" fill="white">[Person]</text>
+<text x="160" y="541.4" text-anchor="middle" font-size="20" font-weight="400" fill="white">Готує науковий розділ</text>
+<polyline points="303,510 476,510 573,681" stroke="#545454" stroke-width="2" fill="none"/><polygon points="573,681 561.8109603207278,672.5854060670956 571.5188951045061,667.0785658681103" fill="#545454"/>
+<ellipse cx="160.0" cy="613.0" rx="33.0" ry="33.0" fill="#08427b" stroke="none" stroke-width="2"/>
+<rect x="17.0" y="638.0" width="286" height="124" rx="35" fill="#08427b" stroke="none" stroke-width="2"/>
+<text x="160" y="671.0" text-anchor="middle" font-size="25" font-weight="700" fill="white">Представник</text>
+<text x="160" y="700.0" text-anchor="middle" font-size="25" font-weight="700" fill="white">партнера</text>
+<text x="160" y="722.44" text-anchor="middle" font-size="17" font-weight="400" fill="white">[Person]</text>
+<text x="160" y="745.9" text-anchor="middle" font-size="20" font-weight="400" fill="white">Надає матеріали й підписує</text>
+<polyline points="303,700 476,700 573,711" stroke="#545454" stroke-width="2" fill="none"/><polygon points="573,711 559.6132667126959,715.0982156964446 560.8708933393214,704.0082354434749" fill="#545454"/>
+<ellipse cx="160.0" cy="803.0" rx="33.0" ry="33.0" fill="#08427b" stroke="none" stroke-width="2"/>
+<rect x="17.0" y="828.0" width="286" height="124" rx="35" fill="#08427b" stroke="none" stroke-width="2"/>
+<text x="160" y="875.5" text-anchor="middle" font-size="25" font-weight="700" fill="white">Фінансовий фахівець</text>
+<text x="160" y="897.94" text-anchor="middle" font-size="17" font-weight="400" fill="white">[Person]</text>
+<text x="160" y="921.4" text-anchor="middle" font-size="20" font-weight="400" fill="white">Уточнює бюджет</text>
+<polyline points="303,890 476,890 573,760" stroke="#545454" stroke-width="2" fill="none"/><polygon points="573,760 569.794207649196,773.6280187629577 560.8488713861447,766.9534217051424" fill="#545454"/>
+<ellipse cx="160.0" cy="993.0" rx="33.0" ry="33.0" fill="#08427b" stroke="none" stroke-width="2"/>
+<rect x="17.0" y="1018.0" width="286" height="124" rx="35" fill="#08427b" stroke="none" stroke-width="2"/>
+<text x="160" y="1065.5" text-anchor="middle" font-size="25" font-weight="700" fill="white">Внутрішній рецензент</text>
+<text x="160" y="1087.94" text-anchor="middle" font-size="17" font-weight="400" fill="white">[Person]</text>
+<text x="160" y="1111.4" text-anchor="middle" font-size="20" font-weight="400" fill="white">Оцінює готовність</text>
+<polyline points="303,1080 476,1080 573,790" stroke="#545454" stroke-width="2" fill="none"/><polygon points="573,790 574.2194671223889,803.9467881584762 563.6348103323294,800.406402956284" fill="#545454"/>
+<ellipse cx="160.0" cy="1183.0" rx="33.0" ry="33.0" fill="#08427b" stroke="none" stroke-width="2"/>
+<rect x="17.0" y="1208.0" width="286" height="124" rx="35" fill="#08427b" stroke="none" stroke-width="2"/>
+<text x="160" y="1255.5" text-anchor="middle" font-size="25" font-weight="700" fill="white">Адміністратор</text>
+<text x="160" y="1277.94" text-anchor="middle" font-size="17" font-weight="400" fill="white">[Person]</text>
+<text x="160" y="1301.4" text-anchor="middle" font-size="20" font-weight="400" fill="white">Керує обліковими записами</text>
+<polyline points="303,1270 476,1270 573,820" stroke="#545454" stroke-width="2" fill="none"/><polygon points="573,820 575.7497075711905,833.7273124927256 564.8392415364913,831.3755009252459" fill="#545454"/>
+<rect x="573.0" y="610.0" width="264" height="236" rx="7" fill="#2167a5" stroke="none" stroke-width="2"/>
+<rect x="576.0" y="613.0" width="258" height="15" rx="3" fill="#4a545e" stroke="none" stroke-width="2"/>
+<rect x="630.0" y="616.0" width="200" height="9" rx="3" fill="#2167a5" stroke="none" stroke-width="2"/>
+<ellipse cx="584.5" cy="620.5" rx="5.5" ry="5.5" fill="#2167a5" stroke="none" stroke-width="2"/>
+<ellipse cx="600.5" cy="620.5" rx="5.5" ry="5.5" fill="#2167a5" stroke="none" stroke-width="2"/>
+<ellipse cx="616.5" cy="620.5" rx="5.5" ry="5.5" fill="#2167a5" stroke="none" stroke-width="2"/>
+<text x="705" y="709.64" text-anchor="middle" font-size="27" font-weight="700" fill="white">Вебінтерфейс</text>
+<text x="705" y="734.08" text-anchor="middle" font-size="19" font-weight="400" fill="white">[Container: TypeScript,</text>
+<text x="705" y="757.08" text-anchor="middle" font-size="19" font-weight="400" fill="white">React]</text>
+<text x="705" y="782.54" text-anchor="middle" font-size="22" font-weight="400" fill="white">Форми учасників</text>
+<rect x="1101.0" y="610.0" width="298" height="236" rx="0" fill="#2167a5" stroke="none" stroke-width="2"/>
+<text x="1250" y="712.14" text-anchor="middle" font-size="27" font-weight="700" fill="white">API заявок</text>
+<text x="1250" y="736.58" text-anchor="middle" font-size="19" font-weight="400" fill="white">[Container: Java, Spring Boot]</text>
+<text x="1250" y="762.04" text-anchor="middle" font-size="22" font-weight="400" fill="white">Застосовує правила заявки</text>
+<rect x="498.0" y="20.0" width="222" height="172" rx="0" fill="#626c77" stroke="none" stroke-width="2"/>
+<text x="609" y="81.86" text-anchor="middle" font-size="23" font-weight="700" fill="white">Портал конкурсу</text>
+<text x="609" y="102.3" text-anchor="middle" font-size="15" font-weight="400" fill="white">[Software System]</text>
+<text x="609" y="123.76" text-anchor="middle" font-size="18" font-weight="400" fill="white">Публікує умови й</text>
+<text x="609" y="145.76" text-anchor="middle" font-size="18" font-weight="400" fill="white">шаблони</text>
+<polyline points="1137,610 609,360 609,192" stroke="#545454" stroke-width="2" fill="none"/><polygon points="609,192 614.5805305917819,204.83969151943248 603.4194694082181,204.83969151943248" fill="#545454"/>
+<rect x="730.0" y="20.0" width="222" height="172" rx="0" fill="#626c77" stroke="none" stroke-width="2"/>
+<text x="841" y="92.86" text-anchor="middle" font-size="23" font-weight="700" fill="white">ORCID</text>
+<text x="841" y="113.3" text-anchor="middle" font-size="15" font-weight="400" fill="white">[Software System]</text>
+<text x="841" y="134.76" text-anchor="middle" font-size="18" font-weight="400" fill="white">Надає дані профілю</text>
+<polyline points="1211,610 841,360 841,192" stroke="#545454" stroke-width="2" fill="none"/><polygon points="841,192 846.5805305917819,204.83969151943248 835.4194694082181,204.83969151943248" fill="#545454"/>
+<rect x="962.0" y="20.0" width="222" height="172" rx="0" fill="#626c77" stroke="none" stroke-width="2"/>
+<text x="1073" y="81.86" text-anchor="middle" font-size="23" font-weight="700" fill="white">Сервіс КЕП</text>
+<text x="1073" y="102.3" text-anchor="middle" font-size="15" font-weight="400" fill="white">[Software System]</text>
+<text x="1073" y="123.76" text-anchor="middle" font-size="18" font-weight="400" fill="white">Накладає й перевіряє</text>
+<text x="1073" y="145.76" text-anchor="middle" font-size="18" font-weight="400" fill="white">підпис</text>
+<polyline points="1285,610 1073,360 1073,192" stroke="#545454" stroke-width="2" fill="none"/><polygon points="1073,192 1078.580530591782,204.83969151943248 1067.419469408218,204.83969151943248" fill="#545454"/>
+<rect x="1194.0" y="20.0" width="222" height="172" rx="0" fill="#626c77" stroke="none" stroke-width="2"/>
+<text x="1305" y="81.86" text-anchor="middle" font-size="23" font-weight="700" fill="white">Хмарне сховище</text>
+<text x="1305" y="102.3" text-anchor="middle" font-size="15" font-weight="400" fill="white">[Software System]</text>
+<text x="1305" y="123.76" text-anchor="middle" font-size="18" font-weight="400" fill="white">Зберігає файли</text>
+<text x="1305" y="145.76" text-anchor="middle" font-size="18" font-weight="400" fill="white">партнерів</text>
+<polyline points="1359,610 1305,360 1305,192" stroke="#545454" stroke-width="2" fill="none"/><polygon points="1305,192 1310.580530591782,204.83969151943248 1299.419469408218,204.83969151943248" fill="#545454"/>
+<polyline points="837,674 1101,674" stroke="#545454" stroke-width="2" fill="none"/><polygon points="1101,674 1088.1603084805674,679.5805305917819 1088.1603084805674,668.4194694082181" fill="#545454"/>
+<polyline points="1101,778 837,778" stroke="#545454" stroke-width="2" fill="none"/><polygon points="837,778 849.8396915194324,772.4194694082181 849.8396915194324,783.5805305917819" fill="#545454"/>
+<polyline points="573,736 497,774 383,774 303,741" stroke="#545454" stroke-width="2" fill="none"/><polygon points="303,741 316.99753534788414,740.7373135238846 312.741477585622,751.0550293111867" fill="#545454"/>
+<rect x="650.0" y="1100.0" width="320" height="160" rx="0" fill="#2167a5" stroke="none" stroke-width="2"/>
+<ellipse cx="810.0" cy="1259.5" rx="160.0" ry="15.5" fill="#2167a5" stroke="none" stroke-width="2"/>
+<ellipse cx="810.0" cy="1100.5" rx="160.0" ry="15.5" fill="#2167a5" stroke="#175589" stroke-width="2"/>
+<text x="810" y="1171.14" text-anchor="middle" font-size="27" font-weight="700" fill="white">База заявок</text>
+<text x="810" y="1195.58" text-anchor="middle" font-size="19" font-weight="400" fill="white">[Container: MariaDB, InnoDB]</text>
+<text x="810" y="1221.04" text-anchor="middle" font-size="22" font-weight="400" fill="white">Вісім таблиць заявки</text>
+<rect x="1077.0" y="1085.0" width="112.0" height="28" rx="5" fill="#2167a5" stroke="none" stroke-width="2"/>
+<rect x="1075.0" y="1100.0" width="320" height="175" rx="4" fill="#2167a5" stroke="none" stroke-width="2"/>
+<text x="1235" y="1172.14" text-anchor="middle" font-size="27" font-weight="700" fill="white">Архів квитанцій</text>
+<text x="1235" y="1196.58" text-anchor="middle" font-size="19" font-weight="400" fill="white">[Container: S3 Object Lock]</text>
+<text x="1235" y="1222.04" text-anchor="middle" font-size="22" font-weight="400" fill="white">Докази перевірки КЕП</text>
+<polyline points="1160,846 810,1024 810,1085" stroke="#545454" stroke-width="2" fill="none"/><polygon points="810,1085 804.4194694082181,1072.1603084805674 815.5805305917819,1072.1603084805674" fill="#545454"/>
+<polyline points="1235,846 1235,1100" stroke="#545454" stroke-width="2" fill="none"/><polygon points="1235,1100 1229.419469408218,1087.1603084805674 1240.580530591782,1087.1603084805674" fill="#545454"/>
+<rect x="345.26171875" y="94.82" width="117.4765625" height="24.36" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="113.72" text-anchor="middle" font-size="21" font-weight="400" fill="#202020">Розподіляє</text>
+<rect x="363.25390625" y="118.82" width="81.4921875" height="24.36" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="137.72" text-anchor="middle" font-size="21" font-weight="400" fill="#202020">розділи</text>
+<rect x="363.75" y="142.98" width="80.5" height="22.04" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="160.08" text-anchor="middle" font-size="19" font-weight="400" fill="#202020">[HTTPS]</text>
+<rect x="334.0" y="296.82" width="140.0" height="24.36" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="315.72" text-anchor="middle" font-size="21" font-weight="400" fill="#202020">Задає вимоги</text>
+<rect x="363.75" y="320.98" width="80.5" height="22.04" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="338.08" text-anchor="middle" font-size="19" font-weight="400" fill="#202020">[HTTPS]</text>
+<rect x="327.015625" y="486.82" width="153.96875" height="24.36" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="505.72" text-anchor="middle" font-size="21" font-weight="400" fill="#202020">Редагує розділ</text>
+<rect x="363.75" y="510.98" width="80.5" height="22.04" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="528.08" text-anchor="middle" font-size="19" font-weight="400" fill="#202020">[HTTPS]</text>
+<rect x="327.25390625" y="676.82" width="153.4921875" height="24.36" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="695.72" text-anchor="middle" font-size="21" font-weight="400" fill="#202020">Підписує пакет</text>
+<rect x="363.75" y="700.98" width="80.5" height="22.04" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="718.08" text-anchor="middle" font-size="19" font-weight="400" fill="#202020">[HTTPS]</text>
+<rect x="331.75390625" y="866.82" width="144.4921875" height="24.36" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="885.72" text-anchor="middle" font-size="21" font-weight="400" fill="#202020">Уточнює суми</text>
+<rect x="363.75" y="890.98" width="80.5" height="22.04" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="908.08" text-anchor="middle" font-size="19" font-weight="400" fill="#202020">[HTTPS]</text>
+<rect x="322.75390625" y="1056.82" width="162.4921875" height="24.36" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="1075.72" text-anchor="middle" font-size="21" font-weight="400" fill="#202020">Подає висновок</text>
+<rect x="363.75" y="1080.98" width="80.5" height="22.04" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="1098.08" text-anchor="middle" font-size="19" font-weight="400" fill="#202020">[HTTPS]</text>
+<rect x="325.2578125" y="1246.82" width="157.484375" height="24.36" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="1265.72" text-anchor="middle" font-size="21" font-weight="400" fill="#202020">Призначає ролі</text>
+<rect x="363.75" y="1270.98" width="80.5" height="22.04" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="404" y="1288.08" text-anchor="middle" font-size="19" font-weight="400" fill="#202020">[HTTPS]</text>
+<rect x="546.75" y="240.9" width="124.5" height="23.2" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="609" y="258.9" text-anchor="middle" font-size="20" font-weight="400" fill="#202020">Читає умови</text>
+<rect x="544.50390625" y="264.06" width="128.9921875" height="20.88" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="609" y="280.26" text-anchor="middle" font-size="18" font-weight="400" fill="#202020">[GET / HTTPS]</text>
+<rect x="769.0" y="240.9" width="144.0" height="23.2" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="841" y="258.9" text-anchor="middle" font-size="20" font-weight="400" fill="#202020">Читає профіль</text>
+<rect x="776.50390625" y="264.06" width="128.9921875" height="20.88" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="841" y="280.26" text-anchor="middle" font-size="18" font-weight="400" fill="#202020">[GET / HTTPS]</text>
+<rect x="999.50390625" y="240.9" width="146.9921875" height="23.2" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="1073" y="258.9" text-anchor="middle" font-size="20" font-weight="400" fill="#202020">Підписує пакет</text>
+<rect x="1034.5" y="264.06" width="77.0" height="20.88" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="1073" y="280.26" text-anchor="middle" font-size="18" font-weight="400" fill="#202020">[HTTPS]</text>
+<rect x="1227.75390625" y="240.9" width="154.4921875" height="23.2" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="1305" y="258.9" text-anchor="middle" font-size="20" font-weight="400" fill="#202020">Передає файли</text>
+<rect x="1266.5" y="264.06" width="77.0" height="20.88" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="1305" y="280.26" text-anchor="middle" font-size="18" font-weight="400" fill="#202020">[HTTPS]</text>
+<rect x="888.50390625" y="650.82" width="162.9921875" height="24.36" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="970" y="669.72" text-anchor="middle" font-size="21" font-weight="400" fill="#202020">Передає запити</text>
+<rect x="896.25" y="674.98" width="147.5" height="22.04" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="970" y="692.08" text-anchor="middle" font-size="19" font-weight="400" fill="#202020">[JSON / HTTPS]</text>
+<rect x="895.50390625" y="754.82" width="148.9921875" height="24.36" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="970" y="773.72" text-anchor="middle" font-size="21" font-weight="400" fill="#202020">Повертає стан</text>
+<rect x="896.25" y="778.98" width="147.5" height="22.04" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="970" y="796.08" text-anchor="middle" font-size="19" font-weight="400" fill="#202020">[JSON / HTTPS]</text>
+<rect x="326.26953125" y="752.98" width="171.4609375" height="22.04" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="412" y="770.08" text-anchor="middle" font-size="19" font-weight="400" fill="#202020">Показує результат</text>
+<rect x="379.75" y="775.14" width="64.5" height="19.72" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="412" y="790.44" text-anchor="middle" font-size="17" font-weight="400" fill="#202020">[Екран]</text>
+<rect x="857.0" y="933.74" width="172.0" height="25.52" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="943" y="953.54" text-anchor="middle" font-size="22" font-weight="400" fill="#202020">Читає й записує</text>
+<rect x="887.0078125" y="958.9" width="111.984375" height="23.2" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="943" y="976.9" text-anchor="middle" font-size="20" font-weight="400" fill="#202020">[SQL / TLS]</text>
+<rect x="1139.25390625" y="949.74" width="191.4921875" height="25.52" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="1235" y="969.54" text-anchor="middle" font-size="22" font-weight="400" fill="#202020">Архівує квитанцію</text>
+<rect x="1172.25" y="974.9" width="125.5" height="23.2" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="1235" y="992.9" text-anchor="middle" font-size="20" font-weight="400" fill="#202020">[S3 / HTTPS]</text>
+<text x="18" y="1444.04" text-anchor="start" font-size="22" font-weight="400" fill="#383838">Container View: GrantSync</text>
+<text x="18" y="1468.76" text-anchor="start" font-size="18" font-weight="400" fill="#414141">Контейнери GrantSync   ·   17.12.2026</text>
+</svg>

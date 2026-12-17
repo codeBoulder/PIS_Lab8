@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1160 1360" width="1160" height="1360" font-family="Arial,sans-serif"><rect width="100%" height="100%" fill="white"/>
+<rect x="34" y="26" width="1092" height="819" rx="7" fill="none" stroke="#686868" stroke-width="2"/>
+<text x="46" y="809.04" text-anchor="start" font-size="22" font-weight="700" fill="#151515">Приватна мережа</text>
+<text x="46" y="832.44" text-anchor="start" font-size="17" font-weight="400" fill="#313131">[Deployment Node: TCP/IP]</text>
+<rect x="70" y="392" width="368" height="360" rx="7" fill="none" stroke="#686868" stroke-width="2"/>
+<text x="82" y="716.04" text-anchor="start" font-size="22" font-weight="700" fill="#151515">Сервер застосунку</text>
+<text x="82" y="739.44" text-anchor="start" font-size="17" font-weight="400" fill="#313131">[Deployment Node: Linux, JVM]</text>
+<rect x="653" y="58" width="444" height="738" rx="7" fill="none" stroke="#686868" stroke-width="2"/>
+<text x="665" y="760.04" text-anchor="start" font-size="22" font-weight="700" fill="#151515">Сегмент даних</text>
+<text x="665" y="783.44" text-anchor="start" font-size="17" font-weight="400" fill="#313131">[Deployment Node: VLAN]</text>
+<rect x="679" y="79" width="391" height="300" rx="7" fill="none" stroke="#686868" stroke-width="2"/>
+<text x="691" y="343.04" text-anchor="start" font-size="22" font-weight="700" fill="#151515">Сервер БД</text>
+<text x="691" y="366.44" text-anchor="start" font-size="17" font-weight="400" fill="#313131">[Deployment Node: Linux, MariaDB]</text>
+<rect x="679" y="407" width="391" height="304" rx="7" fill="none" stroke="#686868" stroke-width="2"/>
+<text x="691" y="675.04" text-anchor="start" font-size="22" font-weight="700" fill="#151515">Вузол архіву</text>
+<text x="691" y="698.44" text-anchor="start" font-size="17" font-weight="400" fill="#313131">[Deployment Node: MinIO, Object Lock]</text>
+<rect x="332" y="930" width="493" height="349" rx="7" fill="none" stroke="#686868" stroke-width="2"/>
+<text x="344" y="1243.04" text-anchor="start" font-size="22" font-weight="700" fill="#151515">Пристрій учасника</text>
+<text x="344" y="1266.44" text-anchor="start" font-size="17" font-weight="400" fill="#313131">[Deployment Node: ПК або смартфон]</text>
+<rect x="355" y="945" width="448" height="268" rx="7" fill="none" stroke="#686868" stroke-width="2"/>
+<text x="367" y="1177.04" text-anchor="start" font-size="22" font-weight="700" fill="#151515">Браузер</text>
+<text x="367" y="1200.44" text-anchor="start" font-size="17" font-weight="400" fill="#313131">[Deployment Node: Chrome, Firefox]</text>
+<rect x="717.0" y="123.0" width="310" height="158" rx="0" fill="#2167a5" stroke="none" stroke-width="2"/>
+<ellipse cx="872.0" cy="280.5" rx="155.0" ry="15.5" fill="#2167a5" stroke="none" stroke-width="2"/>
+<ellipse cx="872.0" cy="123.5" rx="155.0" ry="15.5" fill="#2167a5" stroke="#175589" stroke-width="2"/>
+<text x="872" y="192.46" text-anchor="middle" font-size="28" font-weight="700" fill="white">База заявок</text>
+<text x="872" y="217.9" text-anchor="middle" font-size="20" font-weight="400" fill="white">[Container: MariaDB, InnoDB]</text>
+<text x="872" y="244.36" text-anchor="middle" font-size="23" font-weight="400" fill="white">Вісім таблиць заявки</text>
+<rect x="719.0" y="437.0" width="108.5" height="28" rx="5" fill="#2167a5" stroke="none" stroke-width="2"/>
+<rect x="717.0" y="452.0" width="310" height="163" rx="4" fill="#2167a5" stroke="none" stroke-width="2"/>
+<text x="872" y="517.46" text-anchor="middle" font-size="28" font-weight="700" fill="white">Архів квитанцій</text>
+<text x="872" y="542.9" text-anchor="middle" font-size="20" font-weight="400" fill="white">[Container: S3 Object Lock]</text>
+<text x="872" y="569.36" text-anchor="middle" font-size="23" font-weight="400" fill="white">Докази перевірки КЕП</text>
+<rect x="98.0" y="432.0" width="310" height="188" rx="0" fill="#2167a5" stroke="none" stroke-width="2"/>
+<text x="253" y="495.96" text-anchor="middle" font-size="28" font-weight="700" fill="white">API заявок</text>
+<text x="253" y="521.4" text-anchor="middle" font-size="20" font-weight="400" fill="white">[Container: Java, Spring Boot]</text>
+<text x="253" y="547.86" text-anchor="middle" font-size="23" font-weight="400" fill="white">Застосовує правила</text>
+<text x="253" y="574.86" text-anchor="middle" font-size="23" font-weight="400" fill="white">заявки</text>
+<rect x="413.0" y="965.0" width="330" height="178" rx="7" fill="#2167a5" stroke="none" stroke-width="2"/>
+<rect x="416.0" y="968.0" width="324" height="15" rx="3" fill="#4a545e" stroke="none" stroke-width="2"/>
+<rect x="470.0" y="971.0" width="266" height="9" rx="3" fill="#2167a5" stroke="none" stroke-width="2"/>
+<ellipse cx="424.5" cy="975.5" rx="5.5" ry="5.5" fill="#2167a5" stroke="none" stroke-width="2"/>
+<ellipse cx="440.5" cy="975.5" rx="5.5" ry="5.5" fill="#2167a5" stroke="none" stroke-width="2"/>
+<ellipse cx="456.5" cy="975.5" rx="5.5" ry="5.5" fill="#2167a5" stroke="none" stroke-width="2"/>
+<text x="578" y="1047.14" text-anchor="middle" font-size="27" font-weight="700" fill="white">Вебінтерфейс</text>
+<text x="578" y="1071.58" text-anchor="middle" font-size="19" font-weight="400" fill="white">[Container: TypeScript, React]</text>
+<text x="578" y="1097.04" text-anchor="middle" font-size="22" font-weight="400" fill="white">Форми учасників</text>
+<polyline points="253,432 373,203 717,203" stroke="#545454" stroke-width="2" fill="none"/><polygon points="717,203 704.1603084805676,208.58053059178192 704.1603084805676,197.41946940821808" fill="#545454"/>
+<polyline points="408,526 717,526" stroke="#545454" stroke-width="2" fill="none"/><polygon points="717,526 704.1603084805676,531.5805305917819 704.1603084805676,520.4194694082181" fill="#545454"/>
+<polyline points="393,620 530,727 530,858 661,965" stroke="#545454" stroke-width="2" fill="none"/><polygon points="661,965 647.5256578786517,961.1997231157641 654.586074646284,952.5556614656721" fill="#545454"/>
+<polyline points="459,965 355,887 355,620" stroke="#545454" stroke-width="2" fill="none"/><polygon points="355,620 360.5805305917819,632.8396915194324 349.4194694082181,632.8396915194324" fill="#545454"/>
+<rect x="416.50390625" y="177.66" width="180.9921875" height="26.68" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="507" y="198.36" text-anchor="middle" font-size="23" font-weight="400" fill="#202020">Читає й записує</text>
+<rect x="447.76171875" y="203.82" width="118.4765625" height="24.36" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="507" y="222.72" text-anchor="middle" font-size="21" font-weight="400" fill="#202020">[SQL / TLS]</text>
+<rect x="453.51171875" y="500.66" width="200.9765625" height="26.68" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="554" y="521.36" text-anchor="middle" font-size="23" font-weight="400" fill="#202020">Архівує квитанцію</text>
+<rect x="487.75" y="526.82" width="132.5" height="24.36" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="554" y="545.72" text-anchor="middle" font-size="21" font-weight="400" fill="#202020">[S3 / HTTPS]</text>
+<rect x="457.25390625" y="721.74" width="155.4921875" height="25.52" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="535" y="741.54" text-anchor="middle" font-size="22" font-weight="400" fill="#202020">Повертає стан</text>
+<rect x="457.75" y="746.9" width="154.5" height="23.2" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="535" y="764.9" text-anchor="middle" font-size="20" font-weight="400" fill="#202020">[JSON / HTTPS]</text>
+<rect x="267.50390625" y="862.74" width="170.9921875" height="25.52" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="353" y="882.54" text-anchor="middle" font-size="22" font-weight="400" fill="#202020">Передає запити</text>
+<rect x="275.75" y="887.9" width="154.5" height="23.2" rx="0" fill="white" stroke="none" stroke-width="2"/>
+<text x="353" y="905.9" text-anchor="middle" font-size="20" font-weight="400" fill="#202020">[JSON / HTTPS]</text>
+<text x="18" y="1324.04" text-anchor="start" font-size="22" font-weight="400" fill="#383838">Deployment View: GrantSync</text>
+<text x="18" y="1348.76" text-anchor="start" font-size="18" font-weight="400" fill="#414141">Розгортання GrantSync у Production   ·   17.12.2026</text>
+</svg>

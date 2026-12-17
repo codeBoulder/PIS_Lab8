@@ -1,0 +1,39 @@
+name: GrantSync C4 in Docker
+on:
+  push:
+    paths:
+      - 'workspace.dsl'
+      - 'compose.yaml'
+      - '.github/workflows/structurizr.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  structurizr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check Docker and the workspace
+        run: |
+          set -eu
+          docker version --format '{{.Server.Version}}'
+          docker compose config --quiet
+          docker compose pull
+          docker image inspect "$(docker compose config --images)" --format '{{index .RepoDigests 0}}'
+          sha256sum workspace.dsl
+          docker compose run --rm --no-deps structurizr validate -workspace /usr/local/structurizr/workspace.dsl
+      - name: Start Structurizr local and verify the GrantSync workspace
+        run: |
+          set -eu
+          docker compose up -d
+          docker compose ps
+          curl -fsSL --retry 30 --retry-delay 2 --retry-all-errors --max-time 8 http://127.0.0.1:8080/ -o /tmp/dashboard.html
+          grep -i 'GrantSync' /tmp/dashboard.html | head -c 280
+          grep -qi 'GrantSync' /tmp/dashboard.html
+          echo 'Structurizr local returned the GrantSync workspace'
+      - name: Stop the container
+        if: always()
+        run: |
+          docker compose logs --tail 40
+          docker compose down
